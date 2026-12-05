@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WhiteSpaces AI — Mumbai's B2B AI Automation &amp; Growth Partner</title>
-  <meta name="description" content="WhiteSpaces AI deploys human-like 24/7 AI Voice & WhatsApp Receptionists, AI Lead Generation Systems, and Workflow Automations in Mumbai—live in 5 working days." />
+  <meta name="description" content="Never miss another patient, client, or high-value lead. WhiteSpaces AI deploys 24/7 AI Voice & WhatsApp Receptionists, MarTech lead funnels, and workflow automations in Mumbai—led by Dr. Mayank Ranjan Srivastava (TISS Mumbai & IIM Ahmedabad Alumnus)." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@
     }
 
     .container {
-      max-width: 1160px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 0 24px;
     }
@@ -94,12 +94,12 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 22px;
     }
 
     .nav-links a {
       text-decoration: none;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 600;
       color: var(--text-muted);
       transition: color 0.15s ease;
@@ -117,7 +117,7 @@
       gap: 8px;
       font-family: inherit;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       padding: 13px 22px;
       border-radius: 8px;
       text-decoration: none;
@@ -151,7 +151,7 @@
 
     .btn-nav {
       padding: 10px 18px;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     /* Hero Section */
@@ -167,7 +167,7 @@
       gap: 8px;
       background-color: var(--surface-orange);
       color: var(--orange);
-      border: 1px solid rgba(232, 93, 4, 0.22);
+      border: 1px solid rgba(232, 93, 4, 0.25);
       font-size: 0.78rem;
       font-weight: 800;
       letter-spacing: 0.06em;
@@ -184,20 +184,29 @@
       background-color: var(--orange);
     }
 
+    .hero-kicker {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--orange);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
     .hero h1 {
-      font-size: clamp(2.15rem, 4.3vw, 3.35rem);
+      font-size: clamp(2.1rem, 4.3vw, 3.3rem);
       font-weight: 800;
       line-height: 1.14;
       letter-spacing: -0.03em;
       color: var(--blue-dark);
-      max-width: 880px;
+      max-width: 900px;
       margin-bottom: 22px;
     }
 
     .hero-sub {
-      font-size: 1.14rem;
+      font-size: 1.12rem;
       color: var(--text-muted);
-      max-width: 760px;
+      max-width: 780px;
       margin-bottom: 34px;
       line-height: 1.65;
     }
@@ -227,8 +236,8 @@
     }
 
     .trust-icon {
-      width: 36px;
-      height: 36px;
+      width: 38px;
+      height: 38px;
       border-radius: 8px;
       background-color: var(--surface-blue);
       color: var(--blue-royal);
@@ -237,6 +246,7 @@
       justify-content: center;
       flex-shrink: 0;
       font-weight: 800;
+      font-size: 0.85rem;
     }
 
     .trust-card h3 {
@@ -259,7 +269,7 @@
     }
 
     .sec-head {
-      max-width: 740px;
+      max-width: 760px;
       margin-bottom: 44px;
     }
 
@@ -285,6 +295,78 @@
     .sec-head p {
       font-size: 1.04rem;
       color: var(--text-muted);
+    }
+
+    /* Section 1: Bottlenecks vs Solutions */
+    .bottleneck-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .bn-row {
+      display: grid;
+      grid-template-columns: 1fr 48px 1fr;
+      align-items: stretch;
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .bn-problem {
+      background-color: var(--surface);
+      padding: 22px 24px;
+    }
+
+    .bn-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #FFFFFF;
+      color: var(--orange);
+      font-weight: 800;
+      font-size: 1.25rem;
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+
+    .bn-solution {
+      background-color: #FFFFFF;
+      padding: 22px 24px;
+    }
+
+    .bn-label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .bn-problem .bn-label {
+      color: var(--text-muted);
+    }
+
+    .bn-solution .bn-label {
+      color: var(--orange);
+    }
+
+    .bn-problem h3,
+    .bn-solution h3 {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 6px;
+    }
+
+    .bn-problem p,
+    .bn-solution p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
     }
 
     /* Interactive Demo Simulation Box */
@@ -496,84 +578,107 @@
       line-height: 1.5;
     }
 
-    /* 5 Services Showcase */
-    .flagship-card {
+    /* Section 2: 5 Core Solutions */
+    .solutions-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .sol-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+      display: grid;
+      grid-template-columns: 1.1fr 1.6fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .sol-card.flagship-row {
       background-color: #FFFFFF;
       border: 2px solid var(--blue-royal);
-      border-radius: 14px;
-      padding: 32px;
-      margin-bottom: 32px;
       box-shadow: var(--shadow-sm);
     }
 
-    .service-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-
-    .service-num-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background-color: var(--surface-blue);
-      color: var(--blue-royal);
-      font-weight: 800;
-      font-size: 0.82rem;
-      padding: 6px 12px;
-      border-radius: 6px;
-      margin-bottom: 10px;
-    }
-
-    .flagship-pill {
-      background-color: var(--orange);
-      color: #FFFFFF;
+    .sol-num {
+      display: inline-block;
       font-size: 0.76rem;
       font-weight: 800;
-      padding: 6px 12px;
-      border-radius: 6px;
       text-transform: uppercase;
       letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background-color: var(--surface-blue);
+      color: var(--blue-royal);
+      margin-bottom: 8px;
     }
 
-    .flagship-card h3 {
-      font-size: 1.5rem;
+    .sol-card.flagship-row .sol-num {
+      background-color: var(--orange);
+      color: #FFFFFF;
+    }
+
+    .sol-card h3 {
+      font-size: 1.18rem;
       font-weight: 800;
       color: var(--blue-dark);
-      margin-bottom: 10px;
+      line-height: 1.3;
     }
 
-    .service-desc {
-      font-size: 0.98rem;
+    .sol-deliverables {
+      font-size: 0.93rem;
       color: var(--text-muted);
-      margin-bottom: 18px;
+      line-height: 1.6;
     }
 
+    .sol-commercial {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: left;
+    }
+
+    .sol-price {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--orange);
+      margin-bottom: 4px;
+    }
+
+    .sol-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    /* Section 3: Flexible Plans Grid & Comparison Table */
     .guardrail-strip {
       background-color: var(--surface-orange);
       border-left: 4px solid var(--orange);
-      padding: 12px 16px;
-      border-radius: 6px;
-      font-size: 0.9rem;
+      padding: 14px 18px;
+      border-radius: 8px;
+      font-size: 0.95rem;
       color: var(--blue-dark);
-      margin-bottom: 28px;
+      margin-bottom: 32px;
+      font-weight: 600;
     }
 
-    /* 3-Column Pricing Grid inside Service 1 */
     .pricing-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      gap: 22px;
+      margin-bottom: 36px;
     }
 
     .plan-card {
       background-color: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px;
+      border-radius: 14px;
+      padding: 28px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -594,21 +699,21 @@
       color: #FFFFFF;
       font-size: 0.72rem;
       font-weight: 800;
-      padding: 4px 10px;
+      padding: 4px 12px;
       border-radius: 999px;
       letter-spacing: 0.05em;
     }
 
-    .plan-card h4 {
-      font-size: 1.12rem;
+    .plan-card h3 {
+      font-size: 1.18rem;
       font-weight: 800;
       color: var(--blue-dark);
       margin-bottom: 12px;
     }
 
     .plan-price-block {
-      padding-bottom: 14px;
-      margin-bottom: 14px;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
 
@@ -623,7 +728,7 @@
     }
 
     .plan-monthly {
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       font-weight: 800;
       color: var(--orange);
     }
@@ -634,138 +739,38 @@
       color: var(--text-muted);
     }
 
-    .plan-list {
+    .plan-specs {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 9px;
-      margin-bottom: 20px;
-      font-size: 0.88rem;
-      color: var(--text-main);
+      gap: 11px;
+      margin-bottom: 22px;
+      font-size: 0.9rem;
     }
 
-    .plan-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-
-    .check {
-      color: var(--orange);
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    /* Services 2 to 5 Grid */
-    .services-4-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
-    .service-box {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px;
+    .plan-specs li {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border);
     }
 
-    .service-box h3 {
-      font-size: 1.24rem;
+    .plan-specs li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .spec-key {
+      font-size: 0.75rem;
       font-weight: 800;
-      color: var(--blue-dark);
-      margin-bottom: 10px;
-    }
-
-    .service-box p {
-      font-size: 0.93rem;
-      color: var(--text-muted);
-      margin-bottom: 14px;
-    }
-
-    .deliverables-box {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 16px;
-      margin-bottom: 18px;
-      font-size: 0.88rem;
-    }
-
-    .deliverables-box strong {
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
       color: var(--blue-royal);
-      display: block;
-      margin-bottom: 4px;
     }
 
-    .commercial-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-
-    .commercial-price {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--orange);
-    }
-
-    .commercial-sub {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: var(--text-muted);
-    }
-
-    /* Target Industries */
-    .industries-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 18px;
-    }
-
-    .ind-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 22px;
-      transition: border-color 0.15s ease;
-    }
-
-    .ind-card:hover {
-      border-color: var(--blue-royal);
-    }
-
-    .ind-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 8px;
-      background-color: var(--surface-orange);
-      color: var(--orange);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-
-    .ind-card h3 {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--blue-dark);
-      margin-bottom: 6px;
-    }
-
-    .ind-card p {
-      font-size: 0.84rem;
-      color: var(--text-muted);
+    .spec-val {
+      color: var(--text-main);
+      font-weight: 600;
     }
 
     /* ROI Calculator */
@@ -867,17 +872,18 @@
       color: var(--orange);
     }
 
-    /* 5-Day Timeline */
+    /* Section 4: 5-Day Go-Live Journey & Industries */
     .timeline-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
       gap: 16px;
+      margin-bottom: 52px;
     }
 
     .time-step {
       background-color: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 20px 18px;
     }
 
@@ -885,7 +891,7 @@
       display: inline-block;
       background-color: var(--blue-royal);
       color: #FFFFFF;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 800;
       padding: 4px 10px;
       border-radius: 6px;
@@ -897,13 +903,70 @@
     }
 
     .time-step h4 {
-      font-size: 0.96rem;
-      font-weight: 700;
+      font-size: 0.98rem;
+      font-weight: 800;
       color: var(--blue-dark);
-      line-height: 1.4;
+      margin-bottom: 8px;
     }
 
-    /* Founder Credentials & Contact Grid */
+    .time-step p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .industries-wrap {
+      background-color: var(--surface);
+      border: 1px solid #DBEAFE;
+      border-radius: 14px;
+      padding: 32px;
+    }
+
+    .industries-wrap h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 18px;
+    }
+
+    .industries-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    .ind-pill-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ind-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      background-color: var(--surface-orange);
+      color: var(--orange);
+      font-size: 0.82rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .ind-pill-card span {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      line-height: 1.35;
+    }
+
+    /* Founder Credentials & Consultation Form */
     .booking-grid {
       display: grid;
       grid-template-columns: 1fr 1.15fr;
@@ -915,7 +978,7 @@
       background-color: var(--surface);
       border: 1px solid #DBEAFE;
       border-radius: 14px;
-      padding: 28px;
+      padding: 30px;
     }
 
     .cred-badge {
@@ -932,21 +995,35 @@
     }
 
     .cred-card h3 {
-      font-size: 1.4rem;
+      font-size: 1.48rem;
       font-weight: 800;
       color: var(--blue-dark);
       margin-bottom: 4px;
     }
 
     .cred-role {
-      font-size: 0.94rem;
+      font-size: 0.96rem;
       font-weight: 700;
       color: var(--orange);
-      margin-bottom: 14px;
+      margin-bottom: 10px;
+    }
+
+    .alumni-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #FFFFFF;
+      border: 1px solid #BFDBFE;
+      color: var(--blue-royal);
+      font-size: 0.84rem;
+      font-weight: 800;
+      padding: 7px 13px;
+      border-radius: 8px;
+      margin-bottom: 16px;
     }
 
     .cred-bio {
-      font-size: 0.92rem;
+      font-size: 0.93rem;
       color: var(--text-muted);
       margin-bottom: 20px;
       line-height: 1.6;
@@ -956,10 +1033,11 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 11px;
       border-top: 1px solid var(--border);
-      padding-top: 16px;
-      font-size: 0.9rem;
+      padding-top: 18px;
+      font-size: 0.92rem;
+      margin-bottom: 22px;
     }
 
     .cred-details li strong {
@@ -974,6 +1052,12 @@
 
     .cred-details a:hover {
       text-decoration: underline;
+    }
+
+    .direct-action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
     }
 
     .form-card {
@@ -1107,12 +1191,14 @@
       color: var(--text-muted);
     }
 
-    @media (max-width: 980px) {
+    @media (max-width: 1024px) {
       .nav-links { display: none; }
       .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .bn-row { grid-template-columns: 1fr; }
+      .bn-arrow { display: none; }
       .demo-body { grid-template-columns: 1fr; }
+      .sol-card { grid-template-columns: 1fr; }
       .pricing-3 { grid-template-columns: 1fr; }
-      .services-4-grid { grid-template-columns: 1fr; }
       .calc-body { grid-template-columns: 1fr; }
       .timeline-grid { grid-template-columns: repeat(2, 1fr); }
       .booking-grid { grid-template-columns: 1fr; }
@@ -1144,14 +1230,15 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#services">Our 5 Services</a>
+        <a href="#bottlenecks">Bottlenecks Solved</a>
+        <a href="#solutions">Our 5 Solutions</a>
         <a href="#live-demo">Live Demo</a>
         <a href="#pricing">Pricing &amp; Plans</a>
-        <a href="#process">5-Day Process</a>
+        <a href="#process">5-Day Go-Live</a>
         <a href="#roi-calculator">ROI Calculator</a>
       </nav>
 
-      <a href="#book-demo" class="btn btn-orange btn-nav">Book Free 15-Min Demo</a>
+      <a href="#book-demo" class="btn btn-orange btn-nav">Book Free 15-Min Consultation</a>
     </div>
   </header>
 
@@ -1161,27 +1248,28 @@
       <div class="container">
         <div class="pill-badge">
           <span class="pill-dot"></span>
-          MUMBAI'S B2B AI AUTOMATION &amp; GROWTH PARTNER
+          B2B AI AUTOMATION &amp; GROWTH PARTNER &bull; MUMBAI &bull; 5-DAY GO-LIVE GUARANTEE
         </div>
 
-        <h1>Stop Losing High-Value Patients &amp; Clients to Missed Calls and Manual Follow-Ups.</h1>
+        <div class="hero-kicker">NEVER MISS ANOTHER PATIENT, CLIENT, OR HIGH-VALUE LEAD</div>
+        <h1>Turn Missed Calls &amp; Manual Follow-Ups Into Confirmed Appointments and 24/7 Revenue Growth.</h1>
 
         <p class="hero-sub">
-          WhiteSpaces AI deploys human-like 24/7 AI Voice &amp; WhatsApp Receptionists, AI Lead Generation Systems, and Workflow Automations that scale your revenue without adding staff overhead—live in 5 working days.
+          Busy clinics, advisory firms, and growing businesses lose 30–40% of inbound opportunities during lunch hours, peak rush, and after 8 PM. WhiteSpaces AI deploys human-like AI receptionists, intelligent lead funnels, and workflow automations tailored to your business—without adding staff overhead.
         </p>
 
         <div class="hero-ctas">
-          <a href="#live-demo" class="btn btn-orange">Experience Live AI Demo (30 Sec)</a>
-          <a href="#services" class="btn btn-blue-outline">Explore All 5 Services</a>
+          <a href="#live-demo" class="btn btn-orange">Experience Live AI Receptionist (30 Sec)</a>
+          <a href="https://wa.me/919594206105?text=Hi%20Dr.%20Mayank,%20I%20would%20like%20to%20experience%20the%20WhiteSpaces%20AI%20demo%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-blue-outline">WhatsApp Us: +91 9594206105</a>
         </div>
 
         <!-- 4-Column Trust Bar -->
         <div class="trust-grid">
           <div class="trust-card">
-            <div class="trust-icon">24/7</div>
+            <div class="trust-icon">1 SEC</div>
             <div>
-              <h3>24/7 Zero Missed Calls</h3>
-              <p>Answers in 1 second</p>
+              <h3>1-Second 24/7 AI Pickup</h3>
+              <p>Zero missed calls</p>
             </div>
           </div>
           <div class="trust-card">
@@ -1199,7 +1287,7 @@
             </div>
           </div>
           <div class="trust-card">
-            <div class="trust-icon">5D</div>
+            <div class="trust-icon">5 DAY</div>
             <div>
               <h3>5-Day Go-Live Guarantee</h3>
               <p>Done-for-you setup</p>
@@ -1209,13 +1297,82 @@
       </div>
     </section>
 
-    <!-- Interactive "Test Our AI Receptionist" Simulation Box -->
+    <!-- Section 1: Solving Your Everyday Revenue & Operational Bottlenecks -->
+    <section id="bottlenecks">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">01 • Immediate Business Impact</span>
+          <h2>Solving Your Everyday Revenue &amp; Operational Bottlenecks</h2>
+          <p>See how WhiteSpaces AI replaces front-desk leaks and manual delays from Day 1.</p>
+        </div>
+
+        <div class="bottleneck-list">
+          <div class="bn-row">
+            <div class="bn-problem">
+              <span class="bn-label">What Holds Your Practice / Firm Back</span>
+              <h3>Unanswered &amp; Busy Phone Lines</h3>
+              <p>Callers hang up when reception is occupied or after clinic/office hours.</p>
+            </div>
+            <div class="bn-arrow">&rarr;</div>
+            <div class="bn-solution">
+              <span class="bn-label">How WhiteSpaces AI Solves It From Day 1</span>
+              <h3>1-Second 24/7 AI Pickup</h3>
+              <p>Answers up to 10 simultaneous calls in natural English, Hindi, and Hinglish.</p>
+            </div>
+          </div>
+
+          <div class="bn-row">
+            <div class="bn-problem">
+              <span class="bn-label">What Holds Your Practice / Firm Back</span>
+              <h3>Slow WhatsApp &amp; Lead Follow-Ups</h3>
+              <p>Hot inquiries go cold within 15 minutes and book with competitors.</p>
+            </div>
+            <div class="bn-arrow">&rarr;</div>
+            <div class="bn-solution">
+              <span class="bn-label">How WhiteSpaces AI Solves It From Day 1</span>
+              <h3>Instant WhatsApp &amp; Calendar Sync</h3>
+              <p>Qualifies inquiries, books real-time slots, and sends location maps immediately.</p>
+            </div>
+          </div>
+
+          <div class="bn-row">
+            <div class="bn-problem">
+              <span class="bn-label">What Holds Your Practice / Firm Back</span>
+              <h3>Repetitive Front-Desk Workload</h3>
+              <p>Staff spend hours answering identical fee, timing, and service questions.</p>
+            </div>
+            <div class="bn-arrow">&rarr;</div>
+            <div class="bn-solution">
+              <span class="bn-label">How WhiteSpaces AI Solves It From Day 1</span>
+              <h3>Trained on Your Knowledge Base</h3>
+              <p>Accurately answers fees, doctor/partner schedules, and preparation instructions.</p>
+            </div>
+          </div>
+
+          <div class="bn-row">
+            <div class="bn-problem">
+              <span class="bn-label">What Holds Your Practice / Firm Back</span>
+              <h3>Low Online Review Velocity</h3>
+              <p>Happy clients rarely leave Google reviews unless prompted at the right moment.</p>
+            </div>
+            <div class="bn-arrow">&rarr;</div>
+            <div class="bn-solution">
+              <span class="bn-label">How WhiteSpaces AI Solves It From Day 1</span>
+              <h3>Automated 5-Star Review Booster</h3>
+              <p>Sends a polite WhatsApp review link 2 hours after every completed visit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive "Experience Our Live AI Receptionist in 30 Seconds" Simulation Box -->
     <section id="live-demo">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-tag">Interactive Simulation</span>
-          <h2>Test Our 24/7 AI Receptionist Live</h2>
-          <p>Switch between industries below and run a 30-second call simulation to see how our AI handles callers and triggers instant WhatsApp &amp; Calendar bookings.</p>
+          <span class="sec-tag">Interactive 30-Second Preview</span>
+          <h2>Experience Our Live AI Receptionist in 30 Seconds</h2>
+          <p>Switch between industries below and run a live simulation to see how our AI handles callers and triggers instant WhatsApp confirmations, Google Maps pins, and Calendar bookings.</p>
         </div>
 
         <div class="demo-box">
@@ -1225,8 +1382,8 @@
               <span>WhiteSpaces AI Voice &amp; WhatsApp Engine</span>
             </div>
             <div class="demo-tabs">
-              <button type="button" class="demo-tab active" data-tab="clinic">Tab 1: Dental / Skin Clinic AI Receptionist</button>
-              <button type="button" class="demo-tab" data-tab="legal">Tab 2: Law Firm / CA Practice AI Receptionist</button>
+              <button type="button" class="demo-tab active" data-tab="clinic">Dental / Skin Clinic AI Receptionist</button>
+              <button type="button" class="demo-tab" data-tab="legal">Law Firm / CA Practice AI Receptionist</button>
             </div>
           </div>
 
@@ -1248,14 +1405,14 @@
             <div class="automation-preview">
               <div class="auto-card" id="waPreviewCard">
                 <span class="auto-badge badge-wa">Instant WhatsApp Confirmation</span>
-                <h4 id="waTitle">WhatsApp Message Dispatched in 1.2s</h4>
-                <p id="waBody">Select "Play Sample Interaction" to watch the automated patient booking message trigger live.</p>
+                <h4 id="waTitle">WhatsApp Message Ready</h4>
+                <p id="waBody">Click "Play Sample Interaction" to watch the automated booking message and Google Maps pin trigger live.</p>
               </div>
 
               <div class="auto-card" id="calPreviewCard">
-                <span class="auto-badge badge-cal">Google Calendar Sync</span>
-                <h4 id="calTitle">Real-Time Calendar Slot Blocked</h4>
-                <p id="calBody">Checks doctor/partner availability live, prevents double-bookings, and schedules a 2-hour post-visit Google Review trigger.</p>
+                <span class="auto-badge badge-cal">Google Calendar &amp; Review Sync</span>
+                <h4 id="calTitle">Real-Time Calendar Slot Blocking</h4>
+                <p id="calBody">Checks live availability, blocks appointment slots, and schedules a 2-hour post-visit Google Review trigger.</p>
               </div>
             </div>
           </div>
@@ -1263,211 +1420,202 @@
       </div>
     </section>
 
-    <!-- All 5 Core Services / Verticals -->
-    <section id="services">
+    <!-- Section 2: Complete AI Transformation Suite — Our 5 Core Solutions -->
+    <section id="solutions">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-tag">Our 5 Core Verticals</span>
-          <h2>Complete AI Transformation Suite — Our 5 Core Verticals</h2>
-          <p>Transparent deliverables, built-in cost controls, and clear commercial plans built specifically for Indian clinics, advisory firms, and mid-market businesses.</p>
+          <span class="sec-tag">02 • Complete AI Transformation Suite</span>
+          <h2>Our 5 Core Solutions</h2>
+          <p>Start with our flagship 24/7 AI Receptionist and expand seamlessly across marketing, operations, team training, and practice analytics as your business scales.</p>
         </div>
 
-        <!-- Service 1 (Flagship) -->
-        <div class="flagship-card" id="pricing">
-          <div class="service-top">
+        <div class="solutions-grid">
+          <!-- Solution 1 -->
+          <div class="sol-card flagship-row">
             <div>
-              <span class="service-num-badge">SERVICE 01 • FLAGSHIP SOLUTION</span>
+              <span class="sol-num">1 • Flagship Entry Solution</span>
               <h3>24/7 AI Voice &amp; WhatsApp Receptionist</h3>
             </div>
-            <span class="flagship-pill">Most Deployed in Mumbai</span>
-          </div>
-
-          <p class="service-desc">
-            Answers inbound calls 24/7 in natural English, Hindi, and Hinglish; handles 10 calls simultaneously; answers FAQs (fees, timings, location); checks real-time calendar availability and books appointments; sends instant WhatsApp confirmations; and triggers automated 5-star Google Review requests 2 hours after every visit.
-          </p>
-
-          <div class="guardrail-strip">
-            <strong>Built-in Cost Guardrails:</strong> Smart 4-minute call cap &amp; anti-timepass prompt rules ensure calling bills stay ultra-low and conversations stay focused on genuine patient/client bookings.
-          </div>
-
-          <!-- 3-Column Pricing Grid directly under Service 1 -->
-          <div class="pricing-3">
-            <!-- Plan A -->
-            <div class="plan-card">
-              <div>
-                <h4>Plan A: Pay-As-You-Go</h4>
-                <div class="plan-price-block">
-                  <div class="plan-setup">One-Time Setup: <strong>₹35,000</strong></div>
-                  <div class="plan-monthly">₹5,000 <span>/ month</span></div>
-                </div>
-                <ul class="plan-list">
-                  <li><span class="check">&#10003;</span> <span>Calling &amp; WhatsApp API billed directly to client at actuals (~₹3,000–₹4,500/mo)</span></li>
-                  <li><span class="check">&#10003;</span> <span>24/7 AI Voice + WhatsApp Receptionist</span></li>
-                  <li><span class="check">&#10003;</span> <span>Real-Time Google Calendar Sync</span></li>
-                  <li><span class="check">&#10003;</span> <span>Weekly Call Quality Audits</span></li>
-                </ul>
-              </div>
-              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%;" onclick="selectService('Service 1 - Plan A: Pay-As-You-Go')">Choose Plan A</a>
+            <div class="sol-deliverables">
+              Inbound &amp; outbound AI voice caller, 24/7 WhatsApp assistant, live calendar booking, automated appointment reminders, and post-visit Google Review engine.
             </div>
-
-            <!-- Plan B -->
-            <div class="plan-card popular">
-              <span class="popular-tag">MOST POPULAR</span>
-              <div>
-                <h4>Plan B: All-Inclusive Growth</h4>
-                <div class="plan-price-block">
-                  <div class="plan-setup">One-Time Setup: <strong>₹35,000</strong></div>
-                  <div class="plan-monthly">₹12,000 <span>/ month (All-Inclusive)</span></div>
-                </div>
-                <ul class="plan-list">
-                  <li><span class="check">&#10003;</span> <span><strong>Up to 1,000 Minutes FREE Every Month</strong> (Zero card or API billing hassle)</span></li>
-                  <li><span class="check">&#10003;</span> <span>24/7 AI Voice + WhatsApp + Calendar Sync</span></li>
-                  <li><span class="check">&#10003;</span> <span>Automated 5-Star Google Review Engine</span></li>
-                  <li><span class="check">&#10003;</span> <span>Priority Support &amp; Monthly ROI Report Card</span></li>
-                </ul>
-              </div>
-              <a href="#book-demo" class="btn btn-orange" style="width: 100%;" onclick="selectService('Service 1 - Plan B: All-Inclusive Growth')">Choose Plan B</a>
-            </div>
-
-            <!-- Plan C -->
-            <div class="plan-card">
-              <div>
-                <h4>Plan C: One-Time Ownership</h4>
-                <div class="plan-price-block">
-                  <div class="plan-setup">One-Time Setup: <strong>₹60,000</strong></div>
-                  <div class="plan-monthly">₹0 <span>/ month retainer</span></div>
-                </div>
-                <ul class="plan-list">
-                  <li><span class="check">&#10003;</span> <span>1-Year Technical Warranty Included</span></li>
-                  <li><span class="check">&#10003;</span> <span>Calling &amp; WhatsApp API billed directly at actuals (~₹3,000–₹4,500/mo)</span></li>
-                  <li><span class="check">&#10003;</span> <span>Full Ownership of Voice &amp; Workflow Setup</span></li>
-                  <li><span class="check">&#10003;</span> <span>Staff Handover &amp; SOP Documentation</span></li>
-                </ul>
-              </div>
-              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%;" onclick="selectService('Service 1 - Plan C: One-Time Ownership')">Choose Plan C</a>
+            <div class="sol-commercial">
+              <div class="sol-price">Setup: ₹35,000</div>
+              <span class="sol-note">Plans: ₹5k/mo, ₹12k/mo, or ₹60k One-Time</span>
+              <a href="#pricing" class="btn btn-orange" style="width: 100%; padding: 9px 14px; font-size: 0.84rem;">Compare 3 Plans</a>
             </div>
           </div>
-        </div>
 
-        <!-- Services 2, 3, 4, 5 -->
-        <div class="services-4-grid">
-          <!-- Service 2 -->
-          <div class="service-box">
+          <!-- Solution 2 -->
+          <div class="sol-card">
             <div>
-              <span class="service-num-badge">SERVICE 02</span>
-              <h3>AI-Powered MarTech &amp; Lead Generation Systems</h3>
-              <p>End-to-end client acquisition engine combining high-converting Meta (Facebook/Instagram) &amp; Google Local Search Ads with instant AI WhatsApp/Voice lead qualification, automated follow-up sequences, and CRM pipeline management.</p>
-              <div class="deliverables-box">
-                <strong>Key Deliverables:</strong>
-                Ad campaign setup &amp; optimization, custom landing pages, instant 5-second AI lead callback, and automated re-targeting of cold leads.
-              </div>
+              <span class="sol-num">Solution 02</span>
+              <h3>AI-Powered MarTech &amp; Lead Systems</h3>
             </div>
-            <div class="commercial-bar">
-              <div class="commercial-price">
-                ₹20,000 / month Retainer
-                <span class="commercial-sub">Ad spend paid directly by client to Meta/Google for 100% transparency</span>
-              </div>
-              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 2: AI MarTech & Lead Generation')">Enquire Now</a>
+            <div class="sol-deliverables">
+              High-converting Meta &amp; Google Local Search Ads paired with instant AI lead qualification, automated WhatsApp nurturing sequences, and CRM tracking.
+            </div>
+            <div class="sol-commercial">
+              <div class="sol-price">Retainer: ₹20,000 / mo</div>
+              <span class="sol-note">Ad spend paid directly by client</span>
+              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%; padding: 9px 14px; font-size: 0.84rem;" onclick="selectService('2. AI-Powered MarTech & Lead Systems (₹20,000/mo)')">Enquire Now</a>
             </div>
           </div>
 
-          <!-- Service 3 -->
-          <div class="service-box">
+          <!-- Solution 3 -->
+          <div class="sol-card">
             <div>
-              <span class="service-num-badge">SERVICE 03</span>
-              <h3>SME AI Strategy &amp; Business Process Audits</h3>
-              <p>Deep-dive operational audit of your business to eliminate repetitive manual work across front-desk, billing, HR attendance, vendor follow-ups, and internal reporting.</p>
-              <div class="deliverables-box">
-                <strong>Key Deliverables:</strong>
-                Complete workflow bottleneck map, custom Make.com/n8n &amp; API automation builds, automated payment/invoice reminders, and staff SOPs.
-              </div>
+              <span class="sol-num">Solution 03</span>
+              <h3>SME AI Strategy &amp; Workflow Audits</h3>
             </div>
-            <div class="commercial-bar">
-              <div class="commercial-price">
-                ₹35,000 per Audit &amp; Build
-                <span class="commercial-sub">One-time project fee for custom workflow implementation</span>
-              </div>
-              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 3: SME AI Strategy & Process Audit')">Enquire Now</a>
+            <div class="sol-deliverables">
+              End-to-end operational audit and custom automation for billing reminders, payment follow-ups, staff attendance, HR onboarding, and internal reporting.
+            </div>
+            <div class="sol-commercial">
+              <div class="sol-price">Project Fee: ₹35,000</div>
+              <span class="sol-note">One-time audit &amp; custom build</span>
+              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%; padding: 9px 14px; font-size: 0.84rem;" onclick="selectService('3. SME AI Strategy & Workflow Audits (₹35,000)')">Enquire Now</a>
             </div>
           </div>
 
-          <!-- Service 4 -->
-          <div class="service-box">
+          <!-- Solution 4 -->
+          <div class="sol-card">
             <div>
-              <span class="service-num-badge">SERVICE 04</span>
-              <h3>Corporate AI Workshops &amp; Executive Training</h3>
-              <p>Practical, hands-on 1-day AI implementation workshops designed for business owners, corporate leadership teams, doctors' associations, and CA/legal chapters.</p>
-              <div class="deliverables-box">
-                <strong>Key Deliverables:</strong>
-                Live training on AI tools for sales, operations, marketing, and decision-making; custom prompt playbooks; post-workshop implementation checklist.
-              </div>
+              <span class="sol-num">Solution 04</span>
+              <h3>Corporate AI Workshops &amp; Training</h3>
             </div>
-            <div class="commercial-bar">
-              <div class="commercial-price">
-                ₹65,000 per Workshop
-                <span class="commercial-sub">Up to 25–30 participants; customized for your industry</span>
-              </div>
-              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 4: Corporate AI Workshops & Training')">Enquire Now</a>
+            <div class="sol-deliverables">
+              Practical, hands-on 1-day executive workshops for corporate teams, medical/dental associations, and leadership groups to master daily AI productivity.
+            </div>
+            <div class="sol-commercial">
+              <div class="sol-price">Workshop: ₹65,000</div>
+              <span class="sol-note">Up to 25–30 participants</span>
+              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%; padding: 9px 14px; font-size: 0.84rem;" onclick="selectService('4. Corporate AI Workshops & Training (₹65,000)')">Enquire Now</a>
             </div>
           </div>
 
-          <!-- Service 5 -->
-          <div class="service-box">
+          <!-- Solution 5 -->
+          <div class="sol-card">
             <div>
-              <span class="service-num-badge">SERVICE 05</span>
-              <h3>WhiteSpaces AI OS (Custom Micro-SaaS &amp; Practice Dashboard)</h3>
-              <p>A unified, white-label software dashboard built specifically for clinics and professional advisory firms to track every call recording, WhatsApp chat, booked appointment, staff task, and monthly ROI in one place.</p>
-              <div class="deliverables-box">
-                <strong>Key Deliverables:</strong>
-                Cloud dashboard access, multi-user staff logins, real-time analytics, and automated monthly revenue-saved reports.
-              </div>
+              <span class="sol-num">Solution 05</span>
+              <h3>WhiteSpaces AI OS (Unified Practice Dashboard)</h3>
             </div>
-            <div class="commercial-bar">
-              <div class="commercial-price">
-                ₹3,500 / month per User
-                <span class="commercial-sub">Billed per active user license</span>
-              </div>
-              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 5: WhiteSpaces AI OS Dashboard')">Enquire Now</a>
+            <div class="sol-deliverables">
+              All-in-one cloud dashboard unifying call recordings, WhatsApp chats, booked appointments, staff tasks, and monthly ROI analytics in a single view.
+            </div>
+            <div class="sol-commercial">
+              <div class="sol-price">License: ₹3,500 / mo</div>
+              <span class="sol-note">Per active user license</span>
+              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%; padding: 9px 14px; font-size: 0.84rem;" onclick="selectService('5. WhiteSpaces AI OS Dashboard (₹3,500/user/mo)')">Enquire Now</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Who We Serve -->
-    <section>
+    <!-- Section 3: Flexible Plans for 24/7 AI Voice & WhatsApp Receptionist -->
+    <section id="pricing">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-tag">Target Verticals</span>
-          <h2>Who We Serve Across Mumbai &amp; India</h2>
-          <p>High-trust, appointment-driven practices and mid-market enterprises where every missed call costs real revenue.</p>
+          <span class="sec-tag">03 • Transparent Commercials</span>
+          <h2>Flexible Plans for 24/7 AI Voice &amp; WhatsApp Receptionist</h2>
+          <p>Choose the commercial structure that best fits your practice or firm.</p>
         </div>
 
-        <div class="industries-grid">
-          <div class="ind-card">
-            <div class="ind-icon">01</div>
-            <h3>Dental, Skin &amp; Aesthetic Clinics</h3>
-            <p>Powai, Bandra, Andheri, Juhu &amp; Thane specialty clinics handling high inbound enquiry volumes.</p>
+        <div class="guardrail-strip">
+          Built-In Cost Protection: Every plan includes a built-in 4-minute call cap so you never face unexpected calling bills.
+        </div>
+
+        <div class="pricing-3">
+          <!-- Plan 1 -->
+          <div class="plan-card">
+            <div>
+              <h3>Plan 1: Pay-As-You-Go</h3>
+              <div class="plan-price-block">
+                <div class="plan-setup">One-Time Custom Setup: <strong>₹35,000</strong></div>
+                <div class="plan-monthly">₹5,000 <span>/ month</span></div>
+              </div>
+              <ul class="plan-specs">
+                <li>
+                  <span class="spec-key">Monthly Support &amp; Mgmt</span>
+                  <span class="spec-val">₹5,000/month</span>
+                </li>
+                <li>
+                  <span class="spec-key">AI Calling &amp; WhatsApp API</span>
+                  <span class="spec-val">Direct at actuals (~₹3.5k/mo)</span>
+                </li>
+                <li>
+                  <span class="spec-key">Optimization &amp; Reporting</span>
+                  <span class="spec-val">Weekly Call Audit + Updates</span>
+                </li>
+                <li>
+                  <span class="spec-key">Best Suited For</span>
+                  <span class="spec-val">Owners wanting direct API billing control</span>
+                </li>
+              </ul>
+            </div>
+            <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%;" onclick="selectService('1. AI Receptionist — Plan 1: Pay-As-You-Go (₹35k setup + ₹5k/mo)')">Select Plan 1</a>
           </div>
-          <div class="ind-card">
-            <div class="ind-icon">02</div>
-            <h3>Doctors, Surgeons &amp; IVF Centers</h3>
-            <p>Multi-doctor OPDs, diagnostic centers, and fertility practices needing 24/7 patient triage.</p>
+
+          <!-- Plan 2 -->
+          <div class="plan-card popular">
+            <span class="popular-tag">MOST POPULAR</span>
+            <div>
+              <h3>Plan 2: All-Inclusive</h3>
+              <div class="plan-price-block">
+                <div class="plan-setup">One-Time Custom Setup: <strong>₹35,000</strong></div>
+                <div class="plan-monthly">₹12,000 <span>/ month (Zero Hassle)</span></div>
+              </div>
+              <ul class="plan-specs">
+                <li>
+                  <span class="spec-key">Monthly Support &amp; Mgmt</span>
+                  <span class="spec-val">₹12,000/month (Zero Hassle)</span>
+                </li>
+                <li>
+                  <span class="spec-key">AI Calling &amp; WhatsApp API</span>
+                  <span class="spec-val" style="color: var(--orange);">1,000 Minutes FREE Every Month</span>
+                </li>
+                <li>
+                  <span class="spec-key">Optimization &amp; Reporting</span>
+                  <span class="spec-val">Priority Support + Monthly ROI Report</span>
+                </li>
+                <li>
+                  <span class="spec-key">Best Suited For</span>
+                  <span class="spec-val">Busy practices wanting one fixed monthly bill</span>
+                </li>
+              </ul>
+            </div>
+            <a href="#book-demo" class="btn btn-orange" style="width: 100%;" onclick="selectService('1. AI Receptionist — Plan 2: All-Inclusive (₹35k setup + ₹12k/mo)')">Select Plan 2</a>
           </div>
-          <div class="ind-card">
-            <div class="ind-icon">03</div>
-            <h3>Boutique Law Firms &amp; Legal Consultants</h3>
-            <p>Instant client intake, consultation scheduling, and confidential case-type routing.</p>
-          </div>
-          <div class="ind-card">
-            <div class="ind-icon">04</div>
-            <h3>Chartered Accountants (CA) &amp; Tax Practices</h3>
-            <p>Automated tax-season enquiry handling, document checklists, and partner calendar booking.</p>
-          </div>
-          <div class="ind-card">
-            <div class="ind-icon">05</div>
-            <h3>Luxury Interior Studios, Real Estate &amp; Corporates</h3>
-            <p>Instant site-visit scheduling, lead qualification, and internal workflow automation.</p>
+
+          <!-- Plan 3 -->
+          <div class="plan-card">
+            <div>
+              <h3>Plan 3: One-Time Ownership</h3>
+              <div class="plan-price-block">
+                <div class="plan-setup">One-Time Custom Setup: <strong>₹60,000</strong></div>
+                <div class="plan-monthly">₹0 <span>/ month (1-Year Warranty)</span></div>
+              </div>
+              <ul class="plan-specs">
+                <li>
+                  <span class="spec-key">Monthly Support &amp; Mgmt</span>
+                  <span class="spec-val">₹0/month (1-Year Warranty)</span>
+                </li>
+                <li>
+                  <span class="spec-key">AI Calling &amp; WhatsApp API</span>
+                  <span class="spec-val">Direct at actuals (~₹3.5k/mo)</span>
+                </li>
+                <li>
+                  <span class="spec-key">Optimization &amp; Reporting</span>
+                  <span class="spec-val">Bug Fixes (New updates ₹5k)</span>
+                </li>
+                <li>
+                  <span class="spec-key">Best Suited For</span>
+                  <span class="spec-val">Businesses preferring zero recurring fees</span>
+                </li>
+              </ul>
+            </div>
+            <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%;" onclick="selectService('1. AI Receptionist — Plan 3: One-Time Ownership (₹60k)')">Select Plan 3</a>
           </div>
         </div>
       </div>
@@ -1477,15 +1625,15 @@
     <section id="roi-calculator">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-tag">ROI Calculator</span>
+          <span class="sec-tag">Interactive ROI Tool</span>
           <h2>Calculate Your Missed-Call Revenue Leak</h2>
-          <p>Adjust the sliders below to see how much revenue your clinic or firm is leaving on the table every month—and what WhiteSpaces AI recovers.</p>
+          <p>Busy practices lose 30–40% of inbound calls during lunch hours, peak rush, and after 8 PM. Adjust the sliders to estimate your annual recovery with WhiteSpaces AI.</p>
         </div>
 
         <div class="calc-card">
           <div class="calc-header">
             <h3>Interactive Missed-Call Revenue Leak Calculator</h3>
-            <p>Conservative estimate based on recovering 35% of missed inbound calls into confirmed appointments/clients.</p>
+            <p>Conservative projection assuming 35% of missed inbound calls convert into confirmed patients or clients.</p>
           </div>
 
           <div class="calc-body">
@@ -1513,7 +1661,7 @@
                 <div class="out-lost" id="monthlyLostOut">₹6,50,000 / mo</div>
               </div>
               <div style="margin-bottom: 20px;">
-                <div class="out-label">Annual Revenue Recovered with WhiteSpaces AI (at 35% conversion)</div>
+                <div class="out-label">Annual Revenue Recovered with WhiteSpaces AI (35% Conversion)</div>
                 <div class="out-recovered" id="annualRecoveredOut">₹27,30,000 / yr</div>
               </div>
               <a href="#book-demo" class="btn btn-orange" style="width: 100%;">Recover This Revenue Now</a>
@@ -1523,64 +1671,104 @@
       </div>
     </section>
 
-    <!-- 5-Day Go-Live Implementation Timeline -->
+    <!-- Section 4: Your 5-Day Go-Live Journey & Industries We Serve -->
     <section id="process">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-tag">Zero Disruption</span>
-          <h2>5-Day Go-Live Implementation Timeline</h2>
-          <p>From your first 30-minute kickoff call to a fully live AI receptionist and workflow system in just 5 working days.</p>
+          <span class="sec-tag">04 • Done-For-You Implementation</span>
+          <h2>Your 5-Day Go-Live Journey &amp; Industries We Serve</h2>
+          <p>Zero technical effort required from you—go from kick-off to live AI call handling in 5 working days.</p>
         </div>
 
         <div class="timeline-grid">
           <div class="time-step">
             <span class="day-badge">DAY 1</span>
-            <h4>30-Min Kickoff &amp; Business FAQ Intake</h4>
+            <h4>30-Minute Kick-Off</h4>
+            <p>Share your clinic/office hours, service fees, team roster, and top FAQs. We provision your dedicated +91 business line.</p>
           </div>
           <div class="time-step">
             <span class="day-badge">DAYS 2–3</span>
-            <h4>Custom AI Voice, WhatsApp &amp; Calendar Build</h4>
+            <h4>Custom AI Training &amp; Integration</h4>
+            <p>We build your bilingual voice &amp; WhatsApp agent, connect your calendar, and configure automated review flows.</p>
           </div>
           <div class="time-step">
             <span class="day-badge">DAY 4</span>
-            <h4>Client Live Testing &amp; Voice Fine-Tuning</h4>
+            <h4>Live Testing &amp; Refinement</h4>
+            <p>Test your AI receptionist on a private line with real-world patient/client questions and fine-tune its tone.</p>
           </div>
           <div class="time-step highlight-step">
             <span class="day-badge">DAY 5 • GO-LIVE</span>
-            <h4>Go-Live &amp; 15-Min Staff Handover</h4>
+            <h4>Go-Live &amp; Staff Handover</h4>
+            <p>Activate smart call forwarding (when busy or unanswered) and train your front-desk team in 15 minutes.</p>
           </div>
           <div class="time-step">
             <span class="day-badge">ONGOING</span>
-            <h4>Weekly Call Audits &amp; 1st-of-Month ROI Report Card</h4>
+            <h4>Weekly Audits &amp; Monthly ROI Report Card</h4>
+            <p>Continuous prompt tuning plus a 1st-of-the-month summary of calls answered, appointments booked, and revenue saved.</p>
+          </div>
+        </div>
+
+        <div class="industries-wrap">
+          <h3>Built Specifically For High-Trust Practices &amp; Firms:</h3>
+          <div class="industries-grid">
+            <div class="ind-pill-card">
+              <div class="ind-num">01</div>
+              <span>Dental &amp; Aesthetic Clinics</span>
+            </div>
+            <div class="ind-pill-card">
+              <div class="ind-num">02</div>
+              <span>Doctors, Surgeons &amp; IVF Centers</span>
+            </div>
+            <div class="ind-pill-card">
+              <div class="ind-num">03</div>
+              <span>Boutique Law Firms</span>
+            </div>
+            <div class="ind-pill-card">
+              <div class="ind-num">04</div>
+              <span>Chartered Accountants (CA) &amp; Tax Consultants</span>
+            </div>
+            <div class="ind-pill-card">
+              <div class="ind-num">05</div>
+              <span>Luxury Real Estate, Architecture &amp; Design Studios</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Leadership Credentials & Demo Booking Form -->
+    <!-- Founder Credentials & Consultation Booking Form -->
     <section id="book-demo" style="border-bottom: none;">
       <div class="container">
         <div class="booking-grid">
-          <!-- Leadership & Direct Contact Card -->
+          <!-- Founder & Direct Contact Card -->
           <div class="cred-card">
-            <span class="cred-badge">Leadership &amp; Direct Desk</span>
+            <span class="cred-badge">Founder &amp; Direct Desk</span>
             <h3>Dr. Mayank Ranjan Srivastava</h3>
-            <div class="cred-role">Founder &amp; Principal AI Consultant — WhiteSpaces AI</div>
+            <div class="cred-role">Founder &amp; Principal AI Strategist — WhiteSpaces AI (Mumbai)</div>
+            <div class="alumni-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E85D04" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Alumnus: TISS Mumbai &amp; IIM Ahmedabad
+            </div>
             <p class="cred-bio">
-              Advising healthcare clinics, legal &amp; CA practices, and growth-focused enterprises in Mumbai on practical, high-ROI AI voice receptionists, automated client acquisition, and business process automation.
+              Call or WhatsApp directly to test a live AI agent in 30 seconds and book a complimentary 15-minute workflow consultation tailored to your practice or firm.
             </p>
             <ul class="cred-details">
-              <li><strong>Headquarters:</strong> Mumbai, Maharashtra, India</li>
-              <li><strong>CEO Direct Email:</strong> <a href="mailto:ceo@whitespacesai.com">ceo@whitespacesai.com</a></li>
-              <li><strong>General &amp; Sales Desk:</strong> <a href="mailto:hello@whitespacesai.com">hello@whitespacesai.com</a></li>
-              <li><strong>Official Domains:</strong> <a href="https://whitespacesai.in" target="_blank" rel="noopener">www.whitespacesai.in</a> &bull; <a href="https://whitespacesai.com" target="_blank" rel="noopener">whitespacesai.com</a></li>
+              <li><strong>Headquarters:</strong> Mumbai, India</li>
+              <li><strong>Academic Pedigree:</strong> Alumnus — TISS Mumbai &amp; IIM Ahmedabad</li>
+              <li><strong>Mobile / WhatsApp:</strong> <a href="tel:+919594206105">+91 9594206105</a></li>
+              <li><strong>Direct Email:</strong> <a href="mailto:ceo@whitespacesai.com">ceo@whitespacesai.com</a></li>
+              <li><strong>Official Website:</strong> <a href="https://www.whitespacesai.com" target="_blank" rel="noopener">www.whitespacesai.com</a></li>
             </ul>
+            <div class="direct-action-row">
+              <a href="https://wa.me/919594206105?text=Hi%20Dr.%20Mayank,%20I%20want%20to%20test%20the%20live%20AI%20receptionist%20and%20book%20a%2015-minute%20consultation." target="_blank" rel="noopener" class="btn btn-orange" style="padding: 11px 18px; font-size: 0.88rem;">WhatsApp Now</a>
+              <a href="tel:+919594206105" class="btn btn-blue-outline" style="padding: 11px 18px; font-size: 0.88rem;">Call +91 9594206105</a>
+            </div>
           </div>
 
-          <!-- Demo Booking Form -->
+          <!-- Consultation Form -->
           <div class="form-card">
-            <h3>Book Your Free 15-Min Live Demo</h3>
-            <p>Experience a live test call tailored to your clinic or firm and receive a custom implementation quote.</p>
+            <h3>Book Your Complimentary 15-Minute Workflow Consultation</h3>
+            <p>Experience a live AI test call tailored to your clinic or firm and receive a custom implementation quote.</p>
 
             <form id="demoBookingForm">
               <div class="form-grid">
@@ -1589,8 +1777,8 @@
                   <input type="text" id="leadName" placeholder="Dr. / Adv. / CA / Name" required />
                 </div>
                 <div class="form-field">
-                  <label for="leadOrg">Clinic / Company Name *</label>
-                  <input type="text" id="leadOrg" placeholder="e.g. Apex Dental Studio" required />
+                  <label for="leadOrg">Practice / Firm Name *</label>
+                  <input type="text" id="leadOrg" placeholder="e.g. Apex Dental & Skin Clinic" required />
                 </div>
                 <div class="form-field">
                   <label for="leadCity">Area / City *</label>
@@ -1601,26 +1789,26 @@
                   <input type="tel" id="leadPhone" placeholder="+91 98XXX XXXXX" required />
                 </div>
                 <div class="form-field full">
-                  <label for="leadService">Select Service *</label>
+                  <label for="leadService">Select Solution / Plan *</label>
                   <select id="leadService" required>
-                    <option value="Service 1: 24/7 AI Voice & WhatsApp Receptionist">Service 1: 24/7 AI Voice &amp; WhatsApp Receptionist (Flagship)</option>
-                    <option value="Service 1 - Plan A: Pay-As-You-Go">Service 1 — Plan A: Pay-As-You-Go (₹35k setup + ₹5k/mo)</option>
-                    <option value="Service 1 - Plan B: All-Inclusive Growth">Service 1 — Plan B: All-Inclusive Growth (₹35k setup + ₹12k/mo)</option>
-                    <option value="Service 1 - Plan C: One-Time Ownership">Service 1 — Plan C: One-Time Ownership (₹60k one-time)</option>
-                    <option value="Service 2: AI MarTech & Lead Generation">Service 2: AI-Powered MarTech &amp; Lead Generation Systems (₹20k/mo)</option>
-                    <option value="Service 3: SME AI Strategy & Process Audit">Service 3: SME AI Strategy &amp; Business Process Audits (₹35k)</option>
-                    <option value="Service 4: Corporate AI Workshops & Training">Service 4: Corporate AI Workshops &amp; Executive Training (₹65k)</option>
-                    <option value="Service 5: WhiteSpaces AI OS Dashboard">Service 5: WhiteSpaces AI OS Micro-SaaS Dashboard (₹3,500/user/mo)</option>
+                    <option value="1. 24/7 AI Voice & WhatsApp Receptionist (Flagship)">1. 24/7 AI Voice &amp; WhatsApp Receptionist (Flagship)</option>
+                    <option value="1. AI Receptionist — Plan 1: Pay-As-You-Go (₹35k setup + ₹5k/mo)">1. AI Receptionist — Plan 1: Pay-As-You-Go (₹35k setup + ₹5k/mo)</option>
+                    <option value="1. AI Receptionist — Plan 2: All-Inclusive (₹35k setup + ₹12k/mo)">1. AI Receptionist — Plan 2: All-Inclusive (₹35k setup + ₹12k/mo)</option>
+                    <option value="1. AI Receptionist — Plan 3: One-Time Ownership (₹60k)">1. AI Receptionist — Plan 3: One-Time Ownership (₹60k)</option>
+                    <option value="2. AI-Powered MarTech & Lead Systems (₹20,000/mo)">2. AI-Powered MarTech &amp; Lead Systems (₹20,000/mo)</option>
+                    <option value="3. SME AI Strategy & Workflow Audits (₹35,000)">3. SME AI Strategy &amp; Workflow Audits (₹35,000)</option>
+                    <option value="4. Corporate AI Workshops & Training (₹65,000)">4. Corporate AI Workshops &amp; Training (₹65,000)</option>
+                    <option value="5. WhiteSpaces AI OS Dashboard (₹3,500/user/mo)">5. WhiteSpaces AI OS Dashboard (₹3,500/user/mo)</option>
                   </select>
                 </div>
               </div>
 
               <button type="submit" class="btn btn-orange" style="width: 100%; margin-top: 18px;">
-                Get Free Live Demo &amp; Custom Quote
+                Book Free 15-Min Consultation &amp; Live Demo
               </button>
 
               <div class="form-feedback" id="bookingFeedback">
-                Thank you! Preparing your demo request directly for <strong>ceo@whitespacesai.com</strong> and <strong>hello@whitespacesai.com</strong>...
+                Preparing your consultation request directly for <strong>ceo@whitespacesai.com</strong>...
               </div>
             </form>
           </div>
@@ -1644,46 +1832,46 @@
             <span class="logo-text">WhiteSpaces<span>AI</span></span>
           </a>
           <p class="footer-desc">
-            Mumbai's B2B AI Automation &amp; Growth Partner. Deploying 24/7 AI Voice &amp; WhatsApp Receptionists and business workflow systems in 5 working days.
+            B2B AI Automation &amp; Growth Partner — Mumbai. Led by Dr. Mayank Ranjan Srivastava (Alumnus: TISS Mumbai &amp; IIM Ahmedabad). 5-Day Go-Live Guarantee.
           </p>
         </div>
 
         <div class="footer-col">
-          <h4>Our 5 Services</h4>
+          <h4>Our 5 Core Solutions</h4>
           <ul>
-            <li><a href="#services">24/7 AI Voice &amp; WhatsApp Receptionist</a></li>
-            <li><a href="#services">AI MarTech &amp; Lead Generation</a></li>
-            <li><a href="#services">SME AI Strategy &amp; Process Audits</a></li>
-            <li><a href="#services">Corporate AI Workshops</a></li>
-            <li><a href="#services">WhiteSpaces AI OS Dashboard</a></li>
+            <li><a href="#solutions">24/7 AI Voice &amp; WhatsApp Receptionist</a></li>
+            <li><a href="#solutions">AI-Powered MarTech &amp; Lead Systems</a></li>
+            <li><a href="#solutions">SME AI Strategy &amp; Workflow Audits</a></li>
+            <li><a href="#solutions">Corporate AI Workshops &amp; Training</a></li>
+            <li><a href="#solutions">WhiteSpaces AI OS Dashboard</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Pricing &amp; Tools</h4>
+          <h4>Plans &amp; Journey</h4>
           <ul>
-            <li><a href="#pricing">Plan A: Pay-As-You-Go</a></li>
-            <li><a href="#pricing">Plan B: All-Inclusive Growth</a></li>
-            <li><a href="#pricing">Plan C: One-Time Ownership</a></li>
-            <li><a href="#live-demo">Live AI Receptionist Demo</a></li>
+            <li><a href="#pricing">Plan 1: Pay-As-You-Go</a></li>
+            <li><a href="#pricing">Plan 2: All-Inclusive (Most Popular)</a></li>
+            <li><a href="#pricing">Plan 3: One-Time Ownership</a></li>
+            <li><a href="#process">5-Day Go-Live Journey</a></li>
             <li><a href="#roi-calculator">Missed-Call ROI Calculator</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Mumbai HQ &amp; Contact</h4>
+          <h4>Mumbai HQ &amp; Direct Contact</h4>
           <ul>
-            <li>Mumbai, Maharashtra, India</li>
+            <li>Dr. Mayank Ranjan Srivastava (TISS &amp; IIMA Alumnus)</li>
+            <li><a href="tel:+919594206105">+91 9594206105</a></li>
             <li><a href="mailto:ceo@whitespacesai.com">ceo@whitespacesai.com</a></li>
-            <li><a href="mailto:hello@whitespacesai.com">hello@whitespacesai.com</a></li>
-            <li><a href="https://whitespacesai.in" target="_blank" rel="noopener">www.whitespacesai.in</a></li>
+            <li><a href="https://www.whitespacesai.com" target="_blank" rel="noopener">www.whitespacesai.com</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div>&copy; <span id="footerYear"></span> WhiteSpaces AI. All rights reserved.</div>
-        <div>Built for Clinics, Advisory Practices &amp; Enterprises in India.</div>
+        <div>&copy; <span id="footerYear"></span> WhiteSpaces AI — Led by Dr. Mayank Ranjan Srivastava (Mumbai). All rights reserved.</div>
+        <div>5-Day Go-Live Guarantee &bull; Built for Clinics, Advisory Practices &amp; Growing Businesses.</div>
       </div>
     </div>
   </footer>
@@ -1696,26 +1884,26 @@
       clinic: {
         messages: [
           { role: 'Caller (Patient)', type: 'caller', text: 'Hello, mujhe kal shaam ko skin consultation aur laser session ke liye appointment chahiye. Fees kya hai?' },
-          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Namaste! Welcome to Aura Skin & Dental Clinic, Powai. First consultation fee ₹800 hai. Kal shaam 5:30 PM aur 6:15 PM ke slots available hain. Kaunsa time book karoon?' },
+          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Namaste! Welcome to Aura Skin & Aesthetic Clinic, Mumbai. First consultation fee ₹800 hai. Kal shaam 5:30 PM aur 6:15 PM ke slots available hain. Kaunsa time book karoon?' },
           { role: 'Caller (Patient)', type: 'caller', text: '5:30 PM confirm kar dijiye. Mera naam Rohan Verma hai.' },
-          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Done, Rohan! Kal 5:30 PM ka slot book ho gaya hai. Maine aapke WhatsApp par clinic location aur confirmation bhej diya hai.' }
+          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Done, Rohan! Kal 5:30 PM ka slot book ho gaya hai. Maine aapke WhatsApp par clinic location map aur confirmation bhej diya hai.' }
         ],
         waTitle: 'WhatsApp Sent to Rohan Verma (+91 98201 XXXXX)',
-        waBody: 'Appointment Confirmed: Aura Skin & Dental Clinic | Tomorrow at 5:30 PM | Google Maps Pin attached. Auto 5-Star Review link scheduled 2 hrs post-visit.',
+        waBody: 'Appointment Confirmed: Aura Skin & Aesthetic Clinic | Tomorrow at 5:30 PM | Google Maps Pin attached. Auto 5-Star Review link scheduled 2 hrs post-visit.',
         calTitle: 'Calendar Blocked: Tomorrow 5:30 PM – 6:00 PM',
-        calBody: 'Patient: Rohan Verma | Service: Skin Consultation | Status: Confirmed via AI Voice Receptionist (Duration: 42 sec).'
+        calBody: 'Patient: Rohan Verma | Service: Skin Consultation | Status: Confirmed via 1-Second AI Pickup (Duration: 42 sec).'
       },
       legal: {
         messages: [
-          { role: 'Caller (Business Owner)', type: 'caller', text: 'Hi, I need to consult a senior partner regarding private limited company compliance and GST notice reply.' },
+          { role: 'Caller (Business Owner)', type: 'caller', text: 'Hi, I need to consult a senior partner regarding private limited company compliance and a GST notice reply.' },
           { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Good afternoon! Thank you for calling Mehta & Associates CA & Legal Advisory. Our Senior Tax Partner has slots tomorrow at 11:00 AM or 3:30 PM. Shall I schedule a 30-minute consultation?' },
           { role: 'Caller (Business Owner)', type: 'caller', text: 'Yes, please book 11:00 AM. I am Siddharth Nair from Andheri.' },
-          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Confirmed, Mr. Nair. Your 11:00 AM consultation is booked. I have sent the Google Meet/office address and document checklist on WhatsApp.' }
+          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Confirmed, Mr. Nair. Your 11:00 AM consultation is booked. I have sent the office location map and required document checklist on WhatsApp.' }
         ],
         waTitle: 'WhatsApp Sent to Siddharth Nair (+91 98192 XXXXX)',
-        waBody: 'Consultation Confirmed: Mehta & Associates | Tomorrow at 11:00 AM | Checklist: Copy of GST Notice & Incorporation Certificate.',
+        waBody: 'Consultation Confirmed: Mehta & Associates | Tomorrow at 11:00 AM | Location Map + Checklist: Copy of GST Notice & Incorporation Certificate.',
         calTitle: 'Calendar Blocked: Tomorrow 11:00 AM – 11:30 AM',
-        calBody: 'Client: Siddharth Nair | Matter: GST Notice & Compliance | Status: Confirmed via AI Receptionist (Duration: 38 sec).'
+        calBody: 'Client: Siddharth Nair | Matter: GST Notice & Compliance | Status: Confirmed via 1-Second AI Pickup (Duration: 38 sec).'
       }
     };
 
@@ -1748,10 +1936,10 @@
         div.innerHTML = `<span class="msg-role">${m.role}</span>${m.text}`;
         transcriptFeed.appendChild(div);
       });
-      waTitle.textContent = 'WhatsApp Confirmation Ready';
-      waBody.textContent = 'Click "Play Sample Interaction" to trigger instant WhatsApp booking confirmation.';
-      calTitle.textContent = 'Google Calendar Sync Ready';
-      calBody.textContent = 'Checks live availability and blocks appointment slot automatically.';
+      waTitle.textContent = 'WhatsApp Message Ready';
+      waBody.textContent = 'Click "Play Sample Interaction" to watch the automated booking message and Google Maps pin trigger live.';
+      calTitle.textContent = 'Real-Time Calendar Slot Blocking';
+      calBody.textContent = 'Checks live availability, blocks appointment slots, and schedules a 2-hour post-visit Google Review trigger.';
     }
 
     document.querySelectorAll('.demo-tab').forEach(btn => {
@@ -1839,7 +2027,7 @@
       }
     }
 
-    // Booking Form Submission
+    // Consultation Form Submission
     document.getElementById('demoBookingForm').addEventListener('submit', function(e) {
       e.preventDefault();
       const name = document.getElementById('leadName').value.trim();
@@ -1850,17 +2038,17 @@
 
       document.getElementById('bookingFeedback').style.display = 'block';
 
-      const subject = encodeURIComponent('Free 15-Min AI Demo Request — ' + org + ' (' + city + ')');
+      const subject = encodeURIComponent('15-Min AI Consultation & Live Demo Request — ' + org + ' (' + city + ')');
       const body = encodeURIComponent(
         'Name: ' + name + '\n' +
-        'Clinic / Company: ' + org + '\n' +
+        'Practice / Firm: ' + org + '\n' +
         'Area / City: ' + city + '\n' +
         'WhatsApp Number: ' + phone + '\n' +
-        'Selected Vertical / Plan: ' + service + '\n\n' +
-        'Please schedule our 15-minute live AI demo.'
+        'Selected Solution / Plan: ' + service + '\n\n' +
+        'Please schedule our complimentary 15-minute workflow consultation and live AI demo.'
       );
 
-      window.location.href = 'mailto:ceo@whitespacesai.com?cc=hello@whitespacesai.com&subject=' + subject + '&body=' + body;
+      window.location.href = 'mailto:ceo@whitespacesai.com?subject=' + subject + '&body=' + body;
     });
   </script>
 
