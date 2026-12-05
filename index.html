@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhiteSpaces AI | आपका एक भी फोन कॉल कभी नहीं छूटेगा</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-white: #FFFFFF;
+      --bg-soft: #F8FAFC;
+      --navy: #0F2537;
+      --orange: #E85D04;
+      --orange-hover: #D05000;
+      --text-dark: #1E293B;
+      --text-gray: #475569;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-white);
+      color: var(--text-dark);
+      line-height: 1.7;
+      font-size: 18px;
+    }
+
+    /* Simple Header & Typographic Logo (No 'W' icon) */
+    header {
+      background: var(--bg-white);
+      border-bottom: 1px solid var(--border);
+      padding: 1.2rem 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand-logo {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border: 2px solid var(--navy);
+      border-radius: 10px;
+      background: #FFFFFF;
+    }
+
+    .brand-logo .name-main {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.5px;
+    }
+
+    .brand-logo .name-ai {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--orange);
+    }
+
+    .btn-primary {
+      background-color: var(--orange);
+      color: #FFFFFF;
+      padding: 0.85rem 1.6rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      display: inline-block;
+      transition: background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--orange-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-soft);
+      color: var(--navy);
+      padding: 0.85rem 1.6rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      border: 2px solid var(--border);
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--navy);
+    }
+
+    /* Hero Section - Pure White, Clean, Easy to Read */
+    .hero {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 4.5rem 6% 4rem;
+      text-align: center;
+    }
+
+    .simple-tag {
+      display: inline-block;
+      background: #FFF7ED;
+      color: var(--orange);
+      border: 1px solid #FFEDD5;
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: var(--text-gray);
+      max-width: 680px;
+      margin: 0 auto 2.2rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    /* Problem & Solution Section */
+    .section {
+      padding: 4rem 6%;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-soft {
+      background-color: var(--bg-soft);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 0.8rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-gray);
+      max-width: 650px;
+      margin: 0 auto 3rem;
+      font-size: 1.05rem;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .simple-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.8rem;
+    }
+
+    .step-badge {
+      display: inline-block;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 0.3rem 0.8rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+    }
+
+    .simple-card h3 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 0.6rem;
+    }
+
+    .simple-card p {
+      font-size: 1rem;
+      color: var(--text-gray);
+    }
+
+    /* Easy Demo Box */
+    .demo-box {
+      background: #FFFFFF;
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .chat-bubble {
+      padding: 1rem 1.2rem;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+
+    .chat-ai {
+      background: #F1F5F9;
+      color: var(--navy);
+      border-left: 4px solid var(--orange);
+    }
+
+    .chat-user {
+      background: #FFF7ED;
+      color: var(--text-dark);
+      border-left: 4px solid var(--navy);
+    }
+
+    .demo-result {
+      margin-top: 1.5rem;
+      padding: 1rem 1.2rem;
+      background: #F0FDF4;
+      border: 1px solid #BBF7D0;
+      border-radius: 10px;
+      color: #166534;
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      padding: 3rem 6%;
+      text-align: center;
+      color: var(--text-gray);
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: var(--orange);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 1rem 4%;
+      }
+      .brand-logo .name-main, .brand-logo .name-ai {
+        font-size: 1.15rem;
+      }
+      .btn-primary {
+        padding: 0.7rem 1.1rem;
+        font-size: 0.92rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Clean Header with Typographic Logo (No 'W' icon) -->
+  <header>
+    <a href="#" class="brand-logo" aria-label="WhiteSpaces AI">
+      <span class="name-main">WhiteSpaces</span>
+      <span class="name-ai">AI</span>
+    </a>
+    <a href="mailto:ceo@whitespacesai.com?subject=Mujhe%20Jankari%20Chahiye" class="btn-primary">हमसे बात करें</a>
+  </header>
+
+  <!-- Main Clear Message -->
+  <main>
+    <section class="hero">
+      <div class="simple-tag">आपके काम का आसान सहायक • मुंबई, भारत</div>
+      <h1>अब आपके ऑफिस या क्लिनिक का एक भी फोन कॉल नहीं छूटेगा।</h1>
+      <p>
+        जब आप अपने काम में व्यस्त होते हैं, तो कई बार ग्राहकों के फोन छूट जाते हैं। हमारा स्मार्ट फोन सहायक <strong>24 घंटे हर कॉल उठाता है</strong>, ग्राहक से प्यार से बात करता है, और उनकी मीटिंग या अपॉइंटमेंट बुक कर देता है।
+      </p>
+      <div class="hero-buttons">
+        <a href="#demo" class="btn-primary">देखें यह कैसे बात करता है</a>
+        <a href="mailto:ceo@whitespacesai.com?subject=Free%20Demo%20Chahiye" class="btn-secondary">फ्री डेमो बुक करें</a>
+      </div>
+    </section>
+
+    <!-- What Problem We Solve -->
+    <section class="section section-soft">
+      <div class="container">
+        <h2 class="section-title">हम आपकी क्या मदद करते हैं?</h2>
+        <p class="section-subtitle">कोई मुश्किल तकनीक नहीं—बस तीन सीधे फायदे जो आपका समय और पैसा बचाते हैं।</p>
+
+        <div class="cards-grid">
+          <div class="simple-card">
+            <div class="step-badge">1. हर कॉल उठेगा</div>
+            <h3>रात हो या छुट्टी का दिन</h3>
+            <p>ग्राहक कभी भी फोन करें, हमारा सहायक 1 सेकंड में फोन उठाएगा। अब कोई भी ग्राहक दूसरे के पास नहीं जाएगा।</p>
+          </div>
+
+          <div class="simple-card">
+            <div class="step-badge">2. आसान भाषा में बात</div>
+            <h3>हिंदी और अंग्रेजी दोनों में</h3>
+            <p>यह बिल्कुल एक समझदार इंसान की तरह हिंदी, अंग्रेजी या हिंग्लिश में ग्राहक के सवालों के सही जवाब देता है।</p>
+          </div>
+
+          <div class="simple-card">
+            <div class="step-badge">3. सीधा WhatsApp मैसेज</div>
+            <h3>बुकिंग अपने आप पक्की</h3>
+            <p>बात खत्म होते ही ग्राहक के WhatsApp पर समय और पता चला जाता है, और आपके कैलेंडर में मीटिंग जुड़ जाती है।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Super Simple Live Example -->
+    <section id="demo" class="section">
+      <div class="container">
+        <h2 class="section-title">देखें यह फोन पर कैसे बात करता है</h2>
+        <p class="section-subtitle">यह एक छोटा सा उदाहरण है कि जब कोई मरीज या ग्राहक फोन करता है तो क्या होता है:</p>
+
+        <div class="demo-box">
+          <div class="chat-bubble chat-ai">
+            <strong>WhiteSpaces AI:</strong> नमस्ते! डॉ. शर्मा के क्लिनिक में आपका स्वागत है। बताइए मैं आपकी क्या मदद कर सकती हूँ?
+          </div>
+          <div class="chat-bubble chat-user">
+            <strong>ग्राहक (फोन पर):</strong> नमस्ते, मुझे कल शाम 6 बजे डॉक्टर को दिखाना है। क्या समय खाली है?
+          </div>
+          <div class="chat-bubble chat-ai">
+            <strong>WhiteSpaces AI:</strong> जी हाँ, कल शाम 6:00 बजे का समय खाली है। क्या मैं आपका नाम लिखकर यह समय पक्का कर दूँ?
+          </div>
+          <div class="chat-bubble chat-user">
+            <strong>ग्राहक (फोन पर):</strong> जी हाँ, मेरा नाम राहुल है।
+          </div>
+          <div class="demo-result">
+            ✓ काम पूरा हुआ! राहुल के WhatsApp पर कल शाम 6:00 बजे की पर्ची और क्लिनिक का पता भेज दिया गया है।
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who Can Use It -->
+    <section class="section section-soft">
+      <div class="container">
+        <h2 class="section-title">यह किसके लिए सबसे ज़्यादा उपयोगी है?</h2>
+        <p class="section-subtitle">हर वह काम जहाँ ग्राहकों के फोन आना ज़रूरी होता है:</p>
+
+        <div class="cards-grid">
+          <div class="simple-card">
+            <h3>डॉक्टर और क्लिनिक</h3>
+            <p>मरीजों के नंबर लगाने और क्लिनिक का समय बताने के लिए।</p>
+          </div>
+          <div class="simple-card">
+            <h3>वकील और CA ऑफिस</h3>
+            <p>नए क्लाइंट की बात सुनने और मीटिंग का समय तय करने के लिए।</p>
+          </div>
+          <div class="simple-card">
+            <h3>ऑफिस और दुकान</h3>
+            <p>ग्राहकों के सवालों के जवाब देने और ऑर्डर की जानकारी लेने के लिए।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple Footer -->
+  <footer>
+    <div style="margin-bottom: 1rem;">
+      <span style="font-weight: 800; font-size: 1.2rem; color: #0F2537;">WhiteSpaces <span style="color: #E85D04;">AI</span></span>
+    </div>
+    <p style="margin-bottom: 0.6rem;">मुंबई, महाराष्ट्र, भारत</p>
+    <p style="margin-bottom: 1.2rem;">संपर्क करें: <a href="mailto:ceo@whitespacesai.com">ceo@whitespacesai.com</a></p>
+    <p style="font-size: 0.85rem; color: #94A3B8;">&copy; 2026 WhiteSpaces AI. सर्वाधिकार सुरक्षित।</p>
+  </footer>
+
+</body>
+</html>
