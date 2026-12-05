@@ -1,400 +1,476 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WhiteSpaces AI | आपका एक भी फोन कॉल कभी नहीं छूटेगा</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>WhiteSpaces AI — Practical AI Consulting for Growing Businesses</title>
+  <meta name="description" content="We help businesses automate everyday operations, cut repetitive work, and adopt practical AI—without technical complexity." />
   <style>
     :root {
-      --bg-white: #FFFFFF;
-      --bg-soft: #F8FAFC;
-      --navy: #0F2537;
-      --orange: #E85D04;
-      --orange-hover: #D05000;
-      --text-dark: #1E293B;
-      --text-gray: #475569;
-      --border: #E2E8F0;
+      --bg: #ffffff;
+      --surface: #fafafa;
+      --text-primary: #111111;
+      --text-secondary: #52525b;
+      --border: #e4e4e7;
+      --accent: #111111;
+      --accent-hover: #27272a;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
     body {
-      background-color: var(--bg-white);
-      color: var(--text-dark);
-      line-height: 1.7;
-      font-size: 18px;
-    }
-
-    /* Simple Header & Typographic Logo (No 'W' icon) */
-    header {
-      background: var(--bg-white);
-      border-bottom: 1px solid var(--border);
-      padding: 1.2rem 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .brand-logo {
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 14px;
-      border: 2px solid var(--navy);
-      border-radius: 10px;
-      background: #FFFFFF;
-    }
-
-    .brand-logo .name-main {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--navy);
-      letter-spacing: -0.5px;
-    }
-
-    .brand-logo .name-ai {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--orange);
-    }
-
-    .btn-primary {
-      background-color: var(--orange);
-      color: #FFFFFF;
-      padding: 0.85rem 1.6rem;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
-      border: none;
-      cursor: pointer;
-      display: inline-block;
-      transition: background 0.2s;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--orange-hover);
-    }
-
-    .btn-secondary {
-      background-color: var(--bg-soft);
-      color: var(--navy);
-      padding: 0.85rem 1.6rem;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
-      border: 2px solid var(--border);
-      cursor: pointer;
-      display: inline-block;
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--navy);
-    }
-
-    /* Hero Section - Pure White, Clean, Easy to Read */
-    .hero {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 4.5rem 6% 4rem;
-      text-align: center;
-    }
-
-    .simple-tag {
-      display: inline-block;
-      background: #FFF7ED;
-      color: var(--orange);
-      border: 1px solid #FFEDD5;
-      padding: 0.4rem 1rem;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      margin-bottom: 1.5rem;
-    }
-
-    .hero h1 {
-      font-size: clamp(2rem, 4.5vw, 3.1rem);
-      font-weight: 800;
-      color: var(--navy);
-      line-height: 1.25;
-      margin-bottom: 1.2rem;
-    }
-
-    .hero p {
-      font-size: 1.2rem;
-      color: var(--text-gray);
-      max-width: 680px;
-      margin: 0 auto 2.2rem;
-    }
-
-    .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 1rem;
-    }
-
-    /* Problem & Solution Section */
-    .section {
-      padding: 4rem 6%;
-      border-top: 1px solid var(--border);
-    }
-
-    .section-soft {
-      background-color: var(--bg-soft);
+      background-color: #ffffff;
+      color: var(--text-primary);
     }
 
     .container {
       max-width: 960px;
       margin: 0 auto;
+      padding: 0 24px;
     }
 
-    .section-title {
-      text-align: center;
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
-      font-weight: 800;
-      color: var(--navy);
-      margin-bottom: 0.8rem;
+    /* Header */
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
     }
 
-    .section-subtitle {
-      text-align: center;
-      color: var(--text-gray);
-      max-width: 650px;
-      margin: 0 auto 3rem;
-      font-size: 1.05rem;
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
     }
 
-    .cards-grid {
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 12px 22px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid var(--accent);
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.88rem;
+      color: #ffffff !important;
+    }
+
+    .btn-outline {
+      background-color: #ffffff;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--surface);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 96px 0 84px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      max-width: 740px;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 1.12rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 34px;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 48px;
+      max-width: 620px;
+    }
+
+    .section-header h2 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    /* Grid */
+    .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
+      gap: 24px;
     }
 
-    .simple-card {
-      background: #FFFFFF;
+    .card {
+      background-color: #ffffff;
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.8rem;
-    }
-
-    .step-badge {
-      display: inline-block;
-      background: var(--navy);
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 0.9rem;
-      padding: 0.3rem 0.8rem;
       border-radius: 8px;
-      margin-bottom: 1rem;
+      padding: 28px;
     }
 
-    .simple-card h3 {
-      font-size: 1.2rem;
-      color: var(--navy);
-      margin-bottom: 0.6rem;
-    }
-
-    .simple-card p {
-      font-size: 1rem;
-      color: var(--text-gray);
-    }
-
-    /* Easy Demo Box */
-    .demo-box {
-      background: #FFFFFF;
-      border: 2px solid var(--border);
-      border-radius: 16px;
-      padding: 2rem;
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
-    .chat-bubble {
-      padding: 1rem 1.2rem;
-      border-radius: 12px;
-      margin-bottom: 1rem;
-      font-size: 1rem;
-    }
-
-    .chat-ai {
-      background: #F1F5F9;
-      color: var(--navy);
-      border-left: 4px solid var(--orange);
-    }
-
-    .chat-user {
-      background: #FFF7ED;
-      color: var(--text-dark);
-      border-left: 4px solid var(--navy);
-    }
-
-    .demo-result {
-      margin-top: 1.5rem;
-      padding: 1rem 1.2rem;
-      background: #F0FDF4;
-      border: 1px solid #BBF7D0;
-      border-radius: 10px;
-      color: #166534;
+    .card-num {
+      font-size: 0.82rem;
       font-weight: 600;
-      font-size: 0.98rem;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Steps */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 32px;
+    }
+
+    .step-item {
+      border-top: 2px solid var(--text-primary);
+      padding-top: 20px;
+    }
+
+    .step-item h3 {
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .step-item p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    /* Contact */
+    .contact-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .contact-info p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin-bottom: 24px;
+    }
+
+    .direct-email {
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .direct-email a {
+      color: var(--text-primary);
+      text-decoration: underline;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.94rem;
+      font-family: inherit;
+      color: var(--text-primary);
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--text-primary);
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-note {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      display: none;
+      margin-top: 6px;
     }
 
     /* Footer */
     footer {
-      background: #FFFFFF;
-      border-top: 1px solid var(--border);
-      padding: 3rem 6%;
-      text-align: center;
-      color: var(--text-gray);
-      font-size: 0.95rem;
+      padding: 36px 0;
+      background-color: #ffffff;
     }
 
-    footer a {
-      color: var(--orange);
-      font-weight: 700;
-      text-decoration: none;
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
     }
 
-    @media (max-width: 600px) {
-      header {
-        padding: 1rem 4%;
+    @media (max-width: 720px) {
+      .nav-links a:not(.btn) {
+        display: none;
       }
-      .brand-logo .name-main, .brand-logo .name-ai {
-        font-size: 1.15rem;
+      .hero {
+        padding: 64px 0 56px;
       }
-      .btn-primary {
-        padding: 0.7rem 1.1rem;
-        font-size: 0.92rem;
+      .contact-box {
+        grid-template-columns: 1fr;
+        padding: 28px;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- Clean Header with Typographic Logo (No 'W' icon) -->
   <header>
-    <a href="#" class="brand-logo" aria-label="WhiteSpaces AI">
-      <span class="name-main">WhiteSpaces</span>
-      <span class="name-ai">AI</span>
-    </a>
-    <a href="mailto:ceo@whitespacesai.com?subject=Mujhe%20Jankari%20Chahiye" class="btn-primary">हमसे बात करें</a>
+    <div class="container nav">
+      <a href="#" class="brand">WhiteSpaces AI</a>
+      <nav class="nav-links">
+        <a href="#services">What We Do</a>
+        <a href="#process">How We Work</a>
+        <a href="#contact" class="btn btn-sm">Book a Call</a>
+      </nav>
+    </div>
   </header>
 
-  <!-- Main Clear Message -->
   <main>
     <section class="hero">
-      <div class="simple-tag">आपके काम का आसान सहायक • मुंबई, भारत</div>
-      <h1>अब आपके ऑफिस या क्लिनिक का एक भी फोन कॉल नहीं छूटेगा।</h1>
-      <p>
-        जब आप अपने काम में व्यस्त होते हैं, तो कई बार ग्राहकों के फोन छूट जाते हैं। हमारा स्मार्ट फोन सहायक <strong>24 घंटे हर कॉल उठाता है</strong>, ग्राहक से प्यार से बात करता है, और उनकी मीटिंग या अपॉइंटमेंट बुक कर देता है।
-      </p>
-      <div class="hero-buttons">
-        <a href="#demo" class="btn-primary">देखें यह कैसे बात करता है</a>
-        <a href="mailto:ceo@whitespacesai.com?subject=Free%20Demo%20Chahiye" class="btn-secondary">फ्री डेमो बुक करें</a>
+      <div class="container">
+        <div class="eyebrow">Business AI Advisory &amp; Implementation</div>
+        <h1>Practical AI for businesses that want results, not buzzwords.</h1>
+        <p>
+          We help founders and operations teams automate repetitive workflows, organize company knowledge, and deploy reliable AI tools—explained in plain language and built around your existing team.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn">Schedule a Consultation</a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
       </div>
     </section>
 
-    <!-- What Problem We Solve -->
-    <section class="section section-soft">
+    <section id="services">
       <div class="container">
-        <h2 class="section-title">हम आपकी क्या मदद करते हैं?</h2>
-        <p class="section-subtitle">कोई मुश्किल तकनीक नहीं—बस तीन सीधे फायदे जो आपका समय और पैसा बचाते हैं।</p>
-
-        <div class="cards-grid">
-          <div class="simple-card">
-            <div class="step-badge">1. हर कॉल उठेगा</div>
-            <h3>रात हो या छुट्टी का दिन</h3>
-            <p>ग्राहक कभी भी फोन करें, हमारा सहायक 1 सेकंड में फोन उठाएगा। अब कोई भी ग्राहक दूसरे के पास नहीं जाएगा।</p>
+        <div class="section-header">
+          <h2>Where we create immediate value</h2>
+          <p>Focused, high-return implementations designed to save hours every week without disrupting your daily operations.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-num">01</span>
+            <h3>Workflow Automation</h3>
+            <p>Eliminate manual data entry, repetitive follow-ups, report preparation, and routine back-office tasks using dependable AI workflows.</p>
           </div>
-
-          <div class="simple-card">
-            <div class="step-badge">2. आसान भाषा में बात</div>
-            <h3>हिंदी और अंग्रेजी दोनों में</h3>
-            <p>यह बिल्कुल एक समझदार इंसान की तरह हिंदी, अंग्रेजी या हिंग्लिश में ग्राहक के सवालों के सही जवाब देता है।</p>
+          <div class="card">
+            <span class="card-num">02</span>
+            <h3>Internal Knowledge Assistants</h3>
+            <p>Turn your SOPs, policies, product manuals, and past records into a private, searchable assistant your staff can query in seconds.</p>
           </div>
-
-          <div class="simple-card">
-            <div class="step-badge">3. सीधा WhatsApp मैसेज</div>
-            <h3>बुकिंग अपने आप पक्की</h3>
-            <p>बात खत्म होते ही ग्राहक के WhatsApp पर समय और पता चला जाता है, और आपके कैलेंडर में मीटिंग जुड़ जाती है।</p>
+          <div class="card">
+            <span class="card-num">03</span>
+            <h3>AI Readiness &amp; Team Training</h3>
+            <p>Clear guidance on which tools are worth paying for, how to keep business data private, and hands-on training for non-technical teams.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Super Simple Live Example -->
-    <section id="demo" class="section">
+    <section id="process">
       <div class="container">
-        <h2 class="section-title">देखें यह फोन पर कैसे बात करता है</h2>
-        <p class="section-subtitle">यह एक छोटा सा उदाहरण है कि जब कोई मरीज या ग्राहक फोन करता है तो क्या होता है:</p>
-
-        <div class="demo-box">
-          <div class="chat-bubble chat-ai">
-            <strong>WhiteSpaces AI:</strong> नमस्ते! डॉ. शर्मा के क्लिनिक में आपका स्वागत है। बताइए मैं आपकी क्या मदद कर सकती हूँ?
+        <div class="section-header">
+          <h2>A straightforward three-step process</h2>
+          <p>No drawn-out retainers or confusing technical jargon. Just clear milestones and measurable outcomes.</p>
+        </div>
+        <div class="steps">
+          <div class="step-item">
+            <h3>1. Operational Audit</h3>
+            <p>We review how your team currently spends time across sales, support, and operations to pinpoint the highest-impact bottlenecks.</p>
           </div>
-          <div class="chat-bubble chat-user">
-            <strong>ग्राहक (फोन पर):</strong> नमस्ते, मुझे कल शाम 6 बजे डॉक्टर को दिखाना है। क्या समय खाली है?
+          <div class="step-item">
+            <h3>2. Focused Build</h3>
+            <p>We set up, test, and connect the right AI workflows directly into the tools your business already uses every day.</p>
           </div>
-          <div class="chat-bubble chat-ai">
-            <strong>WhiteSpaces AI:</strong> जी हाँ, कल शाम 6:00 बजे का समय खाली है। क्या मैं आपका नाम लिखकर यह समय पक्का कर दूँ?
-          </div>
-          <div class="chat-bubble chat-user">
-            <strong>ग्राहक (फोन पर):</strong> जी हाँ, मेरा नाम राहुल है।
-          </div>
-          <div class="demo-result">
-            ✓ काम पूरा हुआ! राहुल के WhatsApp पर कल शाम 6:00 बजे की पर्ची और क्लिनिक का पता भेज दिया गया है।
+          <div class="step-item">
+            <h3>3. Team Handover</h3>
+            <p>We train your team with simple documentation so your business owns and runs the system independently.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Who Can Use It -->
-    <section class="section section-soft">
+    <section id="contact" style="border-bottom: none;">
       <div class="container">
-        <h2 class="section-title">यह किसके लिए सबसे ज़्यादा उपयोगी है?</h2>
-        <p class="section-subtitle">हर वह काम जहाँ ग्राहकों के फोन आना ज़रूरी होता है:</p>
-
-        <div class="cards-grid">
-          <div class="simple-card">
-            <h3>डॉक्टर और क्लिनिक</h3>
-            <p>मरीजों के नंबर लगाने और क्लिनिक का समय बताने के लिए।</p>
+        <div class="contact-box">
+          <div class="contact-info">
+            <h2>Start a conversation</h2>
+            <p>Tell us a little about your business and where your team is losing time. We will reply within one business day with honest, practical next steps.</p>
+            <div class="direct-email">
+              Or write directly to:<br />
+              <a href="mailto:hello@whitespacesai.com">hello@whitespacesai.com</a>
+            </div>
           </div>
-          <div class="simple-card">
-            <h3>वकील और CA ऑफिस</h3>
-            <p>नए क्लाइंट की बात सुनने और मीटिंग का समय तय करने के लिए।</p>
-          </div>
-          <div class="simple-card">
-            <h3>ऑफिस और दुकान</h3>
-            <p>ग्राहकों के सवालों के जवाब देने और ऑर्डर की जानकारी लेने के लिए।</p>
-          </div>
+          <form id="inquiryForm">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <input type="email" id="email" placeholder="Work Email" required />
+            <input type="text" id="company" placeholder="Company Name" />
+            <textarea id="message" placeholder="How can we help your team?" required></textarea>
+            <button type="submit" class="btn">Send Inquiry</button>
+            <p class="form-note" id="formStatus">Opening your email app to send this inquiry to hello@whitespacesai.com...</p>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Simple Footer -->
   <footer>
-    <div style="margin-bottom: 1rem;">
-      <span style="font-weight: 800; font-size: 1.2rem; color: #0F2537;">WhiteSpaces <span style="color: #E85D04;">AI</span></span>
+    <div class="container footer-inner">
+      <div>WhiteSpaces AI</div>
+      <div>&copy; <span id="year"></span> WhiteSpaces AI. All rights reserved.</div>
     </div>
-    <p style="margin-bottom: 0.6rem;">मुंबई, महाराष्ट्र, भारत</p>
-    <p style="margin-bottom: 1.2rem;">संपर्क करें: <a href="mailto:ceo@whitespacesai.com">ceo@whitespacesai.com</a></p>
-    <p style="font-size: 0.85rem; color: #94A3B8;">&copy; 2026 WhiteSpaces AI. सर्वाधिकार सुरक्षित।</p>
   </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("inquiryForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("name").value.trim();
+      var email = document.getElementById("email").value.trim();
+      var company = document.getElementById("company").value.trim();
+      var message = document.getElementById("message").value.trim();
+
+      var subject = encodeURIComponent("Website Inquiry from " + name + (company ? " (" + company + ")" : ""));
+      var body = encodeURIComponent(
+        "Name: " + name + "
+" +
+        "Email: " + email + "
+" +
+        "Company: " + (company || "Not specified") + "
+
+" +
+        "Message:
+" + message
+      );
+
+      document.getElementById("formStatus").style.display = "block";
+      window.location.href = "mailto:hello@whitespacesai.com?subject=" + subject + "&body=" + body;
+    });
+  </script>
 
 </body>
 </html>
