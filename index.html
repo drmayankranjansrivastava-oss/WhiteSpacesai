@@ -3,17 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WhiteSpaces AI — Practical AI Consulting for Growing Businesses</title>
-  <meta name="description" content="We help businesses automate everyday operations, cut repetitive work, and adopt practical AI—without technical complexity." />
+  <title>WhiteSpaces AI — Mumbai's B2B AI Automation &amp; Growth Partner</title>
+  <meta name="description" content="WhiteSpaces AI deploys human-like 24/7 AI Voice & WhatsApp Receptionists, AI Lead Generation Systems, and Workflow Automations in Mumbai—live in 5 working days." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ffffff;
-      --surface: #fafafa;
-      --text-primary: #111111;
-      --text-secondary: #52525b;
-      --border: #e4e4e7;
-      --accent: #111111;
-      --accent-hover: #27272a;
+      --bg: #FFFFFF;
+      --surface: #F8FAFC;
+      --surface-blue: #EFF6FF;
+      --surface-orange: #FFF7ED;
+      --blue-dark: #0F2537;
+      --blue-royal: #1E3A8A;
+      --blue-mid: #2563EB;
+      --orange: #E85D04;
+      --orange-hover: #D05000;
+      --text-main: #0F2537;
+      --text-muted: #475569;
+      --border: #E2E8F0;
+      --shadow-sm: 0 2px 8px rgba(15, 37, 55, 0.05);
+      --shadow-md: 0 10px 28px rgba(15, 37, 55, 0.08);
     }
 
     * {
@@ -25,450 +35,1832 @@
     html {
       scroll-behavior: smooth;
       background-color: var(--bg);
-      color: var(--text-primary);
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
     body {
-      background-color: #ffffff;
-      color: var(--text-primary);
+      background-color: #FFFFFF;
+      color: var(--text-main);
     }
 
     .container {
-      max-width: 960px;
+      max-width: 1160px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
-    /* Header */
+    /* Sticky Navbar */
     header {
-      background-color: #ffffff;
-      border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
-      z-index: 50;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
     }
 
-    .nav {
+    .nav-wrap {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 72px;
+      height: 76px;
+      gap: 16px;
     }
 
-    .brand {
-      font-size: 1.15rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
       text-decoration: none;
+    }
+
+    .logo-text {
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--blue-dark);
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .logo-text span {
+      color: var(--orange);
+      margin-left: 3px;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 26px;
     }
 
     .nav-links a {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
       text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-muted);
       transition: color 0.15s ease;
     }
 
     .nav-links a:hover {
-      color: var(--text-primary);
+      color: var(--blue-royal);
     }
 
+    /* Buttons */
     .btn {
-      display: inline-block;
-      background-color: var(--accent);
-      color: #ffffff;
-      padding: 12px 22px;
-      font-size: 0.92rem;
-      font-weight: 500;
-      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 13px 22px;
+      border-radius: 8px;
       text-decoration: none;
-      border: 1px solid var(--accent);
       cursor: pointer;
-      transition: background-color 0.15s ease;
+      border: 2px solid transparent;
+      transition: all 0.18s ease;
     }
 
-    .btn:hover {
-      background-color: var(--accent-hover);
+    .btn-orange {
+      background-color: var(--orange);
+      color: #FFFFFF;
+      border-color: var(--orange);
+      box-shadow: 0 4px 14px rgba(232, 93, 4, 0.24);
     }
 
-    .btn-sm {
-      padding: 9px 16px;
+    .btn-orange:hover {
+      background-color: var(--orange-hover);
+      border-color: var(--orange-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-blue-outline {
+      background-color: #FFFFFF;
+      color: var(--blue-royal);
+      border-color: var(--blue-royal);
+    }
+
+    .btn-blue-outline:hover {
+      background-color: var(--surface-blue);
+    }
+
+    .btn-nav {
+      padding: 10px 18px;
       font-size: 0.88rem;
-      color: #ffffff !important;
     }
 
-    .btn-outline {
-      background-color: #ffffff;
-      color: var(--text-primary);
-      border: 1px solid var(--border);
-    }
-
-    .btn-outline:hover {
-      background-color: var(--surface);
-    }
-
-    /* Hero */
+    /* Hero Section */
     .hero {
-      padding: 96px 0 84px;
+      padding: 76px 0 68px;
+      background-color: #FFFFFF;
       border-bottom: 1px solid var(--border);
     }
 
-    .eyebrow {
-      font-size: 0.82rem;
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--surface-orange);
+      color: var(--orange);
+      border: 1px solid rgba(232, 93, 4, 0.22);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-secondary);
-      margin-bottom: 16px;
-      font-weight: 500;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-      max-width: 740px;
+      padding: 7px 14px;
+      border-radius: 999px;
       margin-bottom: 22px;
     }
 
-    .hero p {
-      font-size: 1.12rem;
-      color: var(--text-secondary);
-      max-width: 620px;
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--orange);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.3vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+      color: var(--blue-dark);
+      max-width: 880px;
+      margin-bottom: 22px;
+    }
+
+    .hero-sub {
+      font-size: 1.14rem;
+      color: var(--text-muted);
+      max-width: 760px;
       margin-bottom: 34px;
       line-height: 1.65;
     }
 
-    .hero-actions {
+    .hero-ctas {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
+      margin-bottom: 48px;
     }
 
-    /* Sections */
+    /* 4-Column Trust Bar */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .trust-card {
+      background-color: var(--surface);
+      border: 1px solid #DBEAFE;
+      border-radius: 10px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .trust-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--surface-blue);
+      color: var(--blue-royal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .trust-card h3 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      margin-bottom: 2px;
+    }
+
+    .trust-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* General Sections */
     section {
       padding: 80px 0;
+      background-color: #FFFFFF;
       border-bottom: 1px solid var(--border);
     }
 
-    .section-header {
-      margin-bottom: 48px;
-      max-width: 620px;
+    .sec-head {
+      max-width: 740px;
+      margin-bottom: 44px;
     }
 
-    .section-header h2 {
-      font-size: 1.75rem;
-      font-weight: 600;
-      letter-spacing: -0.025em;
-      margin-bottom: 12px;
-    }
-
-    .section-header p {
-      color: var(--text-secondary);
-      font-size: 1rem;
-    }
-
-    /* Grid */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-    }
-
-    .card {
-      background-color: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 28px;
-    }
-
-    .card-num {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      margin-bottom: 12px;
+    .sec-tag {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--orange);
+      margin-bottom: 10px;
       display: block;
     }
 
-    .card h3 {
-      font-size: 1.12rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-      letter-spacing: -0.01em;
-    }
-
-    .card p {
-      font-size: 0.95rem;
-      color: var(--text-secondary);
-      line-height: 1.6;
-    }
-
-    /* Steps */
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 32px;
-    }
-
-    .step-item {
-      border-top: 2px solid var(--text-primary);
-      padding-top: 20px;
-    }
-
-    .step-item h3 {
-      font-size: 1.08rem;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .step-item p {
-      font-size: 0.94rem;
-      color: var(--text-secondary);
-    }
-
-    /* Contact */
-    .contact-box {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 40px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: start;
-    }
-
-    .contact-info h2 {
-      font-size: 1.65rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
+    .sec-head h2 {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 800;
+      color: var(--blue-dark);
+      letter-spacing: -0.025em;
+      line-height: 1.2;
       margin-bottom: 12px;
     }
 
-    .contact-info p {
-      color: var(--text-secondary);
+    .sec-head p {
+      font-size: 1.04rem;
+      color: var(--text-muted);
+    }
+
+    /* Interactive Demo Simulation Box */
+    .demo-box {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .demo-header {
+      background-color: var(--blue-dark);
+      color: #FFFFFF;
+      padding: 20px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .demo-header-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .live-indicator {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--orange);
+      box-shadow: 0 0 0 4px rgba(232, 93, 4, 0.25);
+    }
+
+    .demo-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .demo-tab {
+      background-color: rgba(255, 255, 255, 0.1);
+      color: #E2E8F0;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+
+    .demo-tab.active {
+      background-color: var(--orange);
+      color: #FFFFFF;
+      border-color: var(--orange);
+    }
+
+    .demo-body {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 28px;
+      background-color: #FFFFFF;
+    }
+
+    .call-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+    }
+
+    .wave {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      height: 24px;
+    }
+
+    .wave span {
+      display: block;
+      width: 4px;
+      height: 8px;
+      background-color: var(--blue-royal);
+      border-radius: 3px;
+      transition: height 0.2s ease;
+    }
+
+    .wave.playing span {
+      background-color: var(--orange);
+      animation: bounce 0.7s infinite ease-in-out;
+    }
+
+    .wave.playing span:nth-child(2) { animation-delay: 0.1s; }
+    .wave.playing span:nth-child(3) { animation-delay: 0.2s; }
+    .wave.playing span:nth-child(4) { animation-delay: 0.3s; }
+    .wave.playing span:nth-child(5) { animation-delay: 0.15s; }
+    .wave.playing span:nth-child(6) { animation-delay: 0.25s; }
+
+    @keyframes bounce {
+      0%, 100% { height: 6px; }
+      50% { height: 22px; }
+    }
+
+    .transcript-feed {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 240px;
+    }
+
+    .msg {
+      padding: 12px 15px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      border: 1px solid var(--border);
+    }
+
+    .msg-caller {
+      background-color: var(--surface);
+      color: var(--text-main);
+      align-self: flex-start;
+      max-width: 92%;
+    }
+
+    .msg-ai {
+      background-color: var(--surface-blue);
+      border-color: #BFDBFE;
+      color: var(--blue-dark);
+      align-self: flex-end;
+      max-width: 92%;
+    }
+
+    .msg-role {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 3px;
+    }
+
+    .msg-caller .msg-role { color: var(--text-muted); }
+    .msg-ai .msg-role { color: var(--orange); }
+
+    .automation-preview {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .auto-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      transition: all 0.25s ease;
+    }
+
+    .auto-card.highlighted {
+      border-color: var(--orange);
+      background-color: var(--surface-orange);
+    }
+
+    .auto-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .badge-wa {
+      background-color: #DCFCE7;
+      color: #166534;
+    }
+
+    .badge-cal {
+      background-color: var(--surface-blue);
+      color: var(--blue-royal);
+    }
+
+    .auto-card h4 {
       font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      margin-bottom: 6px;
+    }
+
+    .auto-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* 5 Services Showcase */
+    .flagship-card {
+      background-color: #FFFFFF;
+      border: 2px solid var(--blue-royal);
+      border-radius: 14px;
+      padding: 32px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .service-num-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--surface-blue);
+      color: var(--blue-royal);
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .flagship-pill {
+      background-color: var(--orange);
+      color: #FFFFFF;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .flagship-card h3 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 10px;
+    }
+
+    .service-desc {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .guardrail-strip {
+      background-color: var(--surface-orange);
+      border-left: 4px solid var(--orange);
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: var(--blue-dark);
+      margin-bottom: 28px;
+    }
+
+    /* 3-Column Pricing Grid inside Service 1 */
+    .pricing-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .plan-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .plan-card.popular {
+      background-color: #FFFFFF;
+      border: 2px solid var(--orange);
+      box-shadow: var(--shadow-md);
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -13px;
+      right: 18px;
+      background-color: var(--orange);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.05em;
+    }
+
+    .plan-card h4 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 12px;
+    }
+
+    .plan-price-block {
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .plan-setup {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .plan-setup strong {
+      color: var(--blue-dark);
+    }
+
+    .plan-monthly {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--orange);
+    }
+
+    .plan-monthly span {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .plan-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 20px;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .plan-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .check {
+      color: var(--orange);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Services 2 to 5 Grid */
+    .services-4-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .service-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-box h3 {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 10px;
+    }
+
+    .service-box p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .deliverables-box {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+    }
+
+    .deliverables-box strong {
+      color: var(--blue-royal);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .commercial-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .commercial-price {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--orange);
+    }
+
+    .commercial-sub {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* Target Industries */
+    .industries-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .ind-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+      transition: border-color 0.15s ease;
+    }
+
+    .ind-card:hover {
+      border-color: var(--blue-royal);
+    }
+
+    .ind-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background-color: var(--surface-orange);
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .ind-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      margin-bottom: 6px;
+    }
+
+    .ind-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* ROI Calculator */
+    .calc-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .calc-header {
+      background-color: var(--blue-royal);
+      color: #FFFFFF;
+      padding: 22px 28px;
+    }
+
+    .calc-header h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .calc-header p {
+      font-size: 0.9rem;
+      color: #DBEAFE;
+    }
+
+    .calc-body {
+      padding: 32px 28px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .slider-group {
       margin-bottom: 24px;
     }
 
-    .direct-email {
-      font-size: 0.94rem;
-      color: var(--text-primary);
-      font-weight: 500;
+    .slider-group:last-child {
+      margin-bottom: 0;
     }
 
-    .direct-email a {
-      color: var(--text-primary);
+    .slider-label {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--blue-dark);
+      margin-bottom: 10px;
+    }
+
+    .slider-val {
+      color: var(--orange);
+      font-weight: 800;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--orange);
+      height: 7px;
+      background: #E2E8F0;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .calc-output {
+      background-color: var(--surface);
+      border: 1px solid #DBEAFE;
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .out-row {
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .out-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+
+    .out-lost {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+    }
+
+    .out-recovered {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--orange);
+    }
+
+    /* 5-Day Timeline */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .time-step {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 18px;
+    }
+
+    .day-badge {
+      display: inline-block;
+      background-color: var(--blue-royal);
+      color: #FFFFFF;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .time-step.highlight-step .day-badge {
+      background-color: var(--orange);
+    }
+
+    .time-step h4 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+      line-height: 1.4;
+    }
+
+    /* Founder Credentials & Contact Grid */
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .cred-card {
+      background-color: var(--surface);
+      border: 1px solid #DBEAFE;
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    .cred-badge {
+      display: inline-block;
+      background-color: var(--surface-blue);
+      color: var(--blue-royal);
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .cred-card h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 4px;
+    }
+
+    .cred-role {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--orange);
+      margin-bottom: 14px;
+    }
+
+    .cred-bio {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .cred-details {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      font-size: 0.9rem;
+    }
+
+    .cred-details li strong {
+      color: var(--blue-dark);
+    }
+
+    .cred-details a {
+      color: var(--blue-royal);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .cred-details a:hover {
       text-decoration: underline;
     }
 
-    form {
-      display: flex;
-      flex-direction: column;
+    .form-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .form-card h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 6px;
+    }
+
+    .form-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 14px;
     }
 
-    input, textarea {
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+    }
+
+    .form-field input,
+    .form-field select {
       width: 100%;
       padding: 12px 14px;
-      background-color: #ffffff;
       border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 0.94rem;
+      border-radius: 8px;
       font-family: inherit;
-      color: var(--text-primary);
+      font-size: 0.93rem;
+      color: var(--text-main);
+      background-color: #FFFFFF;
     }
 
-    input:focus, textarea:focus {
+    .form-field input:focus,
+    .form-field select:focus {
       outline: none;
-      border-color: var(--text-primary);
+      border-color: var(--blue-royal);
     }
 
-    textarea {
-      min-height: 100px;
-      resize: vertical;
-    }
-
-    .form-note {
-      font-size: 0.85rem;
-      color: var(--text-secondary);
+    .form-feedback {
       display: none;
-      margin-top: 6px;
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background-color: var(--surface-blue);
+      color: var(--blue-dark);
+      font-size: 0.88rem;
+      font-weight: 600;
     }
 
     /* Footer */
     footer {
-      padding: 36px 0;
-      background-color: #ffffff;
+      background-color: #FFFFFF;
+      border-top: 3px solid var(--blue-royal);
+      padding: 56px 0 32px;
     }
 
-    .footer-inner {
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .footer-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 14px;
+      max-width: 300px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 0.88rem;
+    }
+
+    .footer-col a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .footer-col a:hover {
+      color: var(--orange);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.88rem;
-      color: var(--text-secondary);
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
     }
 
-    @media (max-width: 720px) {
-      .nav-links a:not(.btn) {
-        display: none;
-      }
-      .hero {
-        padding: 64px 0 56px;
-      }
-      .contact-box {
-        grid-template-columns: 1fr;
-        padding: 28px;
-      }
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .demo-body { grid-template-columns: 1fr; }
+      .pricing-3 { grid-template-columns: 1fr; }
+      .services-4-grid { grid-template-columns: 1fr; }
+      .calc-body { grid-template-columns: 1fr; }
+      .timeline-grid { grid-template-columns: repeat(2, 1fr); }
+      .booking-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .trust-grid { grid-template-columns: 1fr; }
+      .timeline-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
+  <!-- Sticky Top Navigation Bar -->
   <header>
-    <div class="container nav">
-      <a href="#" class="brand">WhiteSpaces AI</a>
+    <div class="container nav-wrap">
+      <!-- Custom SVG Logo (NO 'W' letter — Overlapping Geometric Frames + AI Spark Node) -->
+      <a href="#" class="logo" aria-label="WhiteSpaces AI Home">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="22" height="22" rx="6" stroke="#1E3A8A" stroke-width="3"/>
+          <rect x="14" y="14" width="22" height="22" rx="6" stroke="#0F2537" stroke-width="3"/>
+          <circle cx="20" cy="20" r="4.5" fill="#E85D04"/>
+          <circle cx="20" cy="20" r="7.5" stroke="#E85D04" stroke-opacity="0.35" stroke-width="1.5"/>
+        </svg>
+        <span class="logo-text">WhiteSpaces<span>AI</span></span>
+      </a>
+
       <nav class="nav-links">
-        <a href="#services">What We Do</a>
-        <a href="#process">How We Work</a>
-        <a href="#contact" class="btn btn-sm">Book a Call</a>
+        <a href="#services">Our 5 Services</a>
+        <a href="#live-demo">Live Demo</a>
+        <a href="#pricing">Pricing &amp; Plans</a>
+        <a href="#process">5-Day Process</a>
+        <a href="#roi-calculator">ROI Calculator</a>
       </nav>
+
+      <a href="#book-demo" class="btn btn-orange btn-nav">Book Free 15-Min Demo</a>
     </div>
   </header>
 
   <main>
+    <!-- Hero Section -->
     <section class="hero">
       <div class="container">
-        <div class="eyebrow">Business AI Advisory &amp; Implementation</div>
-        <h1>Practical AI for businesses that want results, not buzzwords.</h1>
-        <p>
-          We help founders and operations teams automate repetitive workflows, organize company knowledge, and deploy reliable AI tools—explained in plain language and built around your existing team.
+        <div class="pill-badge">
+          <span class="pill-dot"></span>
+          MUMBAI'S B2B AI AUTOMATION &amp; GROWTH PARTNER
+        </div>
+
+        <h1>Stop Losing High-Value Patients &amp; Clients to Missed Calls and Manual Follow-Ups.</h1>
+
+        <p class="hero-sub">
+          WhiteSpaces AI deploys human-like 24/7 AI Voice &amp; WhatsApp Receptionists, AI Lead Generation Systems, and Workflow Automations that scale your revenue without adding staff overhead—live in 5 working days.
         </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn">Schedule a Consultation</a>
-          <a href="#services" class="btn btn-outline">Explore Services</a>
-        </div>
-      </div>
-    </section>
 
-    <section id="services">
-      <div class="container">
-        <div class="section-header">
-          <h2>Where we create immediate value</h2>
-          <p>Focused, high-return implementations designed to save hours every week without disrupting your daily operations.</p>
+        <div class="hero-ctas">
+          <a href="#live-demo" class="btn btn-orange">Experience Live AI Demo (30 Sec)</a>
+          <a href="#services" class="btn btn-blue-outline">Explore All 5 Services</a>
         </div>
-        <div class="grid-3">
-          <div class="card">
-            <span class="card-num">01</span>
-            <h3>Workflow Automation</h3>
-            <p>Eliminate manual data entry, repetitive follow-ups, report preparation, and routine back-office tasks using dependable AI workflows.</p>
-          </div>
-          <div class="card">
-            <span class="card-num">02</span>
-            <h3>Internal Knowledge Assistants</h3>
-            <p>Turn your SOPs, policies, product manuals, and past records into a private, searchable assistant your staff can query in seconds.</p>
-          </div>
-          <div class="card">
-            <span class="card-num">03</span>
-            <h3>AI Readiness &amp; Team Training</h3>
-            <p>Clear guidance on which tools are worth paying for, how to keep business data private, and hands-on training for non-technical teams.</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="process">
-      <div class="container">
-        <div class="section-header">
-          <h2>A straightforward three-step process</h2>
-          <p>No drawn-out retainers or confusing technical jargon. Just clear milestones and measurable outcomes.</p>
-        </div>
-        <div class="steps">
-          <div class="step-item">
-            <h3>1. Operational Audit</h3>
-            <p>We review how your team currently spends time across sales, support, and operations to pinpoint the highest-impact bottlenecks.</p>
-          </div>
-          <div class="step-item">
-            <h3>2. Focused Build</h3>
-            <p>We set up, test, and connect the right AI workflows directly into the tools your business already uses every day.</p>
-          </div>
-          <div class="step-item">
-            <h3>3. Team Handover</h3>
-            <p>We train your team with simple documentation so your business owns and runs the system independently.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" style="border-bottom: none;">
-      <div class="container">
-        <div class="contact-box">
-          <div class="contact-info">
-            <h2>Start a conversation</h2>
-            <p>Tell us a little about your business and where your team is losing time. We will reply within one business day with honest, practical next steps.</p>
-            <div class="direct-email">
-              Or write directly to:<br />
-              <a href="mailto:hello@whitespacesai.com">hello@whitespacesai.com</a>
+        <!-- 4-Column Trust Bar -->
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="trust-icon">24/7</div>
+            <div>
+              <h3>24/7 Zero Missed Calls</h3>
+              <p>Answers in 1 second</p>
             </div>
           </div>
-          <form id="inquiryForm">
-            <input type="text" id="name" placeholder="Your Name" required />
-            <input type="email" id="email" placeholder="Work Email" required />
-            <input type="text" id="company" placeholder="Company Name" />
-            <textarea id="message" placeholder="How can we help your team?" required></textarea>
-            <button type="submit" class="btn">Send Inquiry</button>
-            <p class="form-note" id="formStatus">Opening your email app to send this inquiry to hello@whitespacesai.com...</p>
-          </form>
+          <div class="trust-card">
+            <div class="trust-icon">10x</div>
+            <div>
+              <h3>10 Simultaneous Calls</h3>
+              <p>Zero busy tone</p>
+            </div>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">IN</div>
+            <div>
+              <h3>English, Hindi &amp; Hinglish</h3>
+              <p>Natural Indian voice</p>
+            </div>
+          </div>
+          <div class="trust-card">
+            <div class="trust-icon">5D</div>
+            <div>
+              <h3>5-Day Go-Live Guarantee</h3>
+              <p>Done-for-you setup</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive "Test Our AI Receptionist" Simulation Box -->
+    <section id="live-demo">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Interactive Simulation</span>
+          <h2>Test Our 24/7 AI Receptionist Live</h2>
+          <p>Switch between industries below and run a 30-second call simulation to see how our AI handles callers and triggers instant WhatsApp &amp; Calendar bookings.</p>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-header">
+            <div class="demo-header-title">
+              <span class="live-indicator"></span>
+              <span>WhiteSpaces AI Voice &amp; WhatsApp Engine</span>
+            </div>
+            <div class="demo-tabs">
+              <button type="button" class="demo-tab active" data-tab="clinic">Tab 1: Dental / Skin Clinic AI Receptionist</button>
+              <button type="button" class="demo-tab" data-tab="legal">Tab 2: Law Firm / CA Practice AI Receptionist</button>
+            </div>
+          </div>
+
+          <div class="demo-body">
+            <div>
+              <div class="call-controls">
+                <button type="button" id="playSimBtn" class="btn btn-orange" style="padding: 10px 18px; font-size: 0.88rem;">
+                  &#9654; Play Sample Interaction
+                </button>
+                <div class="wave" id="audioWave" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <span id="simStatusText" style="font-size: 0.84rem; font-weight: 700; color: var(--blue-royal);">Ready to simulate</span>
+              </div>
+
+              <div class="transcript-feed" id="transcriptFeed"></div>
+            </div>
+
+            <div class="automation-preview">
+              <div class="auto-card" id="waPreviewCard">
+                <span class="auto-badge badge-wa">Instant WhatsApp Confirmation</span>
+                <h4 id="waTitle">WhatsApp Message Dispatched in 1.2s</h4>
+                <p id="waBody">Select "Play Sample Interaction" to watch the automated patient booking message trigger live.</p>
+              </div>
+
+              <div class="auto-card" id="calPreviewCard">
+                <span class="auto-badge badge-cal">Google Calendar Sync</span>
+                <h4 id="calTitle">Real-Time Calendar Slot Blocked</h4>
+                <p id="calBody">Checks doctor/partner availability live, prevents double-bookings, and schedules a 2-hour post-visit Google Review trigger.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 5 Core Services / Verticals -->
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Our 5 Core Verticals</span>
+          <h2>Complete AI Transformation Suite — Our 5 Core Verticals</h2>
+          <p>Transparent deliverables, built-in cost controls, and clear commercial plans built specifically for Indian clinics, advisory firms, and mid-market businesses.</p>
+        </div>
+
+        <!-- Service 1 (Flagship) -->
+        <div class="flagship-card" id="pricing">
+          <div class="service-top">
+            <div>
+              <span class="service-num-badge">SERVICE 01 • FLAGSHIP SOLUTION</span>
+              <h3>24/7 AI Voice &amp; WhatsApp Receptionist</h3>
+            </div>
+            <span class="flagship-pill">Most Deployed in Mumbai</span>
+          </div>
+
+          <p class="service-desc">
+            Answers inbound calls 24/7 in natural English, Hindi, and Hinglish; handles 10 calls simultaneously; answers FAQs (fees, timings, location); checks real-time calendar availability and books appointments; sends instant WhatsApp confirmations; and triggers automated 5-star Google Review requests 2 hours after every visit.
+          </p>
+
+          <div class="guardrail-strip">
+            <strong>Built-in Cost Guardrails:</strong> Smart 4-minute call cap &amp; anti-timepass prompt rules ensure calling bills stay ultra-low and conversations stay focused on genuine patient/client bookings.
+          </div>
+
+          <!-- 3-Column Pricing Grid directly under Service 1 -->
+          <div class="pricing-3">
+            <!-- Plan A -->
+            <div class="plan-card">
+              <div>
+                <h4>Plan A: Pay-As-You-Go</h4>
+                <div class="plan-price-block">
+                  <div class="plan-setup">One-Time Setup: <strong>₹35,000</strong></div>
+                  <div class="plan-monthly">₹5,000 <span>/ month</span></div>
+                </div>
+                <ul class="plan-list">
+                  <li><span class="check">&#10003;</span> <span>Calling &amp; WhatsApp API billed directly to client at actuals (~₹3,000–₹4,500/mo)</span></li>
+                  <li><span class="check">&#10003;</span> <span>24/7 AI Voice + WhatsApp Receptionist</span></li>
+                  <li><span class="check">&#10003;</span> <span>Real-Time Google Calendar Sync</span></li>
+                  <li><span class="check">&#10003;</span> <span>Weekly Call Quality Audits</span></li>
+                </ul>
+              </div>
+              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%;" onclick="selectService('Service 1 - Plan A: Pay-As-You-Go')">Choose Plan A</a>
+            </div>
+
+            <!-- Plan B -->
+            <div class="plan-card popular">
+              <span class="popular-tag">MOST POPULAR</span>
+              <div>
+                <h4>Plan B: All-Inclusive Growth</h4>
+                <div class="plan-price-block">
+                  <div class="plan-setup">One-Time Setup: <strong>₹35,000</strong></div>
+                  <div class="plan-monthly">₹12,000 <span>/ month (All-Inclusive)</span></div>
+                </div>
+                <ul class="plan-list">
+                  <li><span class="check">&#10003;</span> <span><strong>Up to 1,000 Minutes FREE Every Month</strong> (Zero card or API billing hassle)</span></li>
+                  <li><span class="check">&#10003;</span> <span>24/7 AI Voice + WhatsApp + Calendar Sync</span></li>
+                  <li><span class="check">&#10003;</span> <span>Automated 5-Star Google Review Engine</span></li>
+                  <li><span class="check">&#10003;</span> <span>Priority Support &amp; Monthly ROI Report Card</span></li>
+                </ul>
+              </div>
+              <a href="#book-demo" class="btn btn-orange" style="width: 100%;" onclick="selectService('Service 1 - Plan B: All-Inclusive Growth')">Choose Plan B</a>
+            </div>
+
+            <!-- Plan C -->
+            <div class="plan-card">
+              <div>
+                <h4>Plan C: One-Time Ownership</h4>
+                <div class="plan-price-block">
+                  <div class="plan-setup">One-Time Setup: <strong>₹60,000</strong></div>
+                  <div class="plan-monthly">₹0 <span>/ month retainer</span></div>
+                </div>
+                <ul class="plan-list">
+                  <li><span class="check">&#10003;</span> <span>1-Year Technical Warranty Included</span></li>
+                  <li><span class="check">&#10003;</span> <span>Calling &amp; WhatsApp API billed directly at actuals (~₹3,000–₹4,500/mo)</span></li>
+                  <li><span class="check">&#10003;</span> <span>Full Ownership of Voice &amp; Workflow Setup</span></li>
+                  <li><span class="check">&#10003;</span> <span>Staff Handover &amp; SOP Documentation</span></li>
+                </ul>
+              </div>
+              <a href="#book-demo" class="btn btn-blue-outline" style="width: 100%;" onclick="selectService('Service 1 - Plan C: One-Time Ownership')">Choose Plan C</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Services 2, 3, 4, 5 -->
+        <div class="services-4-grid">
+          <!-- Service 2 -->
+          <div class="service-box">
+            <div>
+              <span class="service-num-badge">SERVICE 02</span>
+              <h3>AI-Powered MarTech &amp; Lead Generation Systems</h3>
+              <p>End-to-end client acquisition engine combining high-converting Meta (Facebook/Instagram) &amp; Google Local Search Ads with instant AI WhatsApp/Voice lead qualification, automated follow-up sequences, and CRM pipeline management.</p>
+              <div class="deliverables-box">
+                <strong>Key Deliverables:</strong>
+                Ad campaign setup &amp; optimization, custom landing pages, instant 5-second AI lead callback, and automated re-targeting of cold leads.
+              </div>
+            </div>
+            <div class="commercial-bar">
+              <div class="commercial-price">
+                ₹20,000 / month Retainer
+                <span class="commercial-sub">Ad spend paid directly by client to Meta/Google for 100% transparency</span>
+              </div>
+              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 2: AI MarTech & Lead Generation')">Enquire Now</a>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-box">
+            <div>
+              <span class="service-num-badge">SERVICE 03</span>
+              <h3>SME AI Strategy &amp; Business Process Audits</h3>
+              <p>Deep-dive operational audit of your business to eliminate repetitive manual work across front-desk, billing, HR attendance, vendor follow-ups, and internal reporting.</p>
+              <div class="deliverables-box">
+                <strong>Key Deliverables:</strong>
+                Complete workflow bottleneck map, custom Make.com/n8n &amp; API automation builds, automated payment/invoice reminders, and staff SOPs.
+              </div>
+            </div>
+            <div class="commercial-bar">
+              <div class="commercial-price">
+                ₹35,000 per Audit &amp; Build
+                <span class="commercial-sub">One-time project fee for custom workflow implementation</span>
+              </div>
+              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 3: SME AI Strategy & Process Audit')">Enquire Now</a>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-box">
+            <div>
+              <span class="service-num-badge">SERVICE 04</span>
+              <h3>Corporate AI Workshops &amp; Executive Training</h3>
+              <p>Practical, hands-on 1-day AI implementation workshops designed for business owners, corporate leadership teams, doctors' associations, and CA/legal chapters.</p>
+              <div class="deliverables-box">
+                <strong>Key Deliverables:</strong>
+                Live training on AI tools for sales, operations, marketing, and decision-making; custom prompt playbooks; post-workshop implementation checklist.
+              </div>
+            </div>
+            <div class="commercial-bar">
+              <div class="commercial-price">
+                ₹65,000 per Workshop
+                <span class="commercial-sub">Up to 25–30 participants; customized for your industry</span>
+              </div>
+              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 4: Corporate AI Workshops & Training')">Enquire Now</a>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-box">
+            <div>
+              <span class="service-num-badge">SERVICE 05</span>
+              <h3>WhiteSpaces AI OS (Custom Micro-SaaS &amp; Practice Dashboard)</h3>
+              <p>A unified, white-label software dashboard built specifically for clinics and professional advisory firms to track every call recording, WhatsApp chat, booked appointment, staff task, and monthly ROI in one place.</p>
+              <div class="deliverables-box">
+                <strong>Key Deliverables:</strong>
+                Cloud dashboard access, multi-user staff logins, real-time analytics, and automated monthly revenue-saved reports.
+              </div>
+            </div>
+            <div class="commercial-bar">
+              <div class="commercial-price">
+                ₹3,500 / month per User
+                <span class="commercial-sub">Billed per active user license</span>
+              </div>
+              <a href="#book-demo" class="btn btn-orange" style="padding: 10px 16px; font-size: 0.85rem;" onclick="selectService('Service 5: WhiteSpaces AI OS Dashboard')">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who We Serve -->
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Target Verticals</span>
+          <h2>Who We Serve Across Mumbai &amp; India</h2>
+          <p>High-trust, appointment-driven practices and mid-market enterprises where every missed call costs real revenue.</p>
+        </div>
+
+        <div class="industries-grid">
+          <div class="ind-card">
+            <div class="ind-icon">01</div>
+            <h3>Dental, Skin &amp; Aesthetic Clinics</h3>
+            <p>Powai, Bandra, Andheri, Juhu &amp; Thane specialty clinics handling high inbound enquiry volumes.</p>
+          </div>
+          <div class="ind-card">
+            <div class="ind-icon">02</div>
+            <h3>Doctors, Surgeons &amp; IVF Centers</h3>
+            <p>Multi-doctor OPDs, diagnostic centers, and fertility practices needing 24/7 patient triage.</p>
+          </div>
+          <div class="ind-card">
+            <div class="ind-icon">03</div>
+            <h3>Boutique Law Firms &amp; Legal Consultants</h3>
+            <p>Instant client intake, consultation scheduling, and confidential case-type routing.</p>
+          </div>
+          <div class="ind-card">
+            <div class="ind-icon">04</div>
+            <h3>Chartered Accountants (CA) &amp; Tax Practices</h3>
+            <p>Automated tax-season enquiry handling, document checklists, and partner calendar booking.</p>
+          </div>
+          <div class="ind-card">
+            <div class="ind-icon">05</div>
+            <h3>Luxury Interior Studios, Real Estate &amp; Corporates</h3>
+            <p>Instant site-visit scheduling, lead qualification, and internal workflow automation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Missed-Call Revenue Leak Calculator -->
+    <section id="roi-calculator">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">ROI Calculator</span>
+          <h2>Calculate Your Missed-Call Revenue Leak</h2>
+          <p>Adjust the sliders below to see how much revenue your clinic or firm is leaving on the table every month—and what WhiteSpaces AI recovers.</p>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-header">
+            <h3>Interactive Missed-Call Revenue Leak Calculator</h3>
+            <p>Conservative estimate based on recovering 35% of missed inbound calls into confirmed appointments/clients.</p>
+          </div>
+
+          <div class="calc-body">
+            <div>
+              <div class="slider-group">
+                <div class="slider-label">
+                  <span>Missed Calls per Week</span>
+                  <span class="slider-val" id="missedCallsVal">10 calls / week</span>
+                </div>
+                <input type="range" id="missedCallsSlider" min="2" max="30" value="10" step="1" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-label">
+                  <span>Average Revenue per Patient / Client</span>
+                  <span class="slider-val" id="avgRevVal">₹15,000</span>
+                </div>
+                <input type="range" id="avgRevSlider" min="5000" max="100000" value="15000" step="1000" />
+              </div>
+            </div>
+
+            <div class="calc-output">
+              <div class="out-row">
+                <div class="out-label">Estimated Monthly Revenue Lost</div>
+                <div class="out-lost" id="monthlyLostOut">₹6,50,000 / mo</div>
+              </div>
+              <div style="margin-bottom: 20px;">
+                <div class="out-label">Annual Revenue Recovered with WhiteSpaces AI (at 35% conversion)</div>
+                <div class="out-recovered" id="annualRecoveredOut">₹27,30,000 / yr</div>
+              </div>
+              <a href="#book-demo" class="btn btn-orange" style="width: 100%;">Recover This Revenue Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Day Go-Live Implementation Timeline -->
+    <section id="process">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Zero Disruption</span>
+          <h2>5-Day Go-Live Implementation Timeline</h2>
+          <p>From your first 30-minute kickoff call to a fully live AI receptionist and workflow system in just 5 working days.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="time-step">
+            <span class="day-badge">DAY 1</span>
+            <h4>30-Min Kickoff &amp; Business FAQ Intake</h4>
+          </div>
+          <div class="time-step">
+            <span class="day-badge">DAYS 2–3</span>
+            <h4>Custom AI Voice, WhatsApp &amp; Calendar Build</h4>
+          </div>
+          <div class="time-step">
+            <span class="day-badge">DAY 4</span>
+            <h4>Client Live Testing &amp; Voice Fine-Tuning</h4>
+          </div>
+          <div class="time-step highlight-step">
+            <span class="day-badge">DAY 5 • GO-LIVE</span>
+            <h4>Go-Live &amp; 15-Min Staff Handover</h4>
+          </div>
+          <div class="time-step">
+            <span class="day-badge">ONGOING</span>
+            <h4>Weekly Call Audits &amp; 1st-of-Month ROI Report Card</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership Credentials & Demo Booking Form -->
+    <section id="book-demo" style="border-bottom: none;">
+      <div class="container">
+        <div class="booking-grid">
+          <!-- Leadership & Direct Contact Card -->
+          <div class="cred-card">
+            <span class="cred-badge">Leadership &amp; Direct Desk</span>
+            <h3>Dr. Mayank Ranjan Srivastava</h3>
+            <div class="cred-role">Founder &amp; Principal AI Consultant — WhiteSpaces AI</div>
+            <p class="cred-bio">
+              Advising healthcare clinics, legal &amp; CA practices, and growth-focused enterprises in Mumbai on practical, high-ROI AI voice receptionists, automated client acquisition, and business process automation.
+            </p>
+            <ul class="cred-details">
+              <li><strong>Headquarters:</strong> Mumbai, Maharashtra, India</li>
+              <li><strong>CEO Direct Email:</strong> <a href="mailto:ceo@whitespacesai.com">ceo@whitespacesai.com</a></li>
+              <li><strong>General &amp; Sales Desk:</strong> <a href="mailto:hello@whitespacesai.com">hello@whitespacesai.com</a></li>
+              <li><strong>Official Domains:</strong> <a href="https://whitespacesai.in" target="_blank" rel="noopener">www.whitespacesai.in</a> &bull; <a href="https://whitespacesai.com" target="_blank" rel="noopener">whitespacesai.com</a></li>
+            </ul>
+          </div>
+
+          <!-- Demo Booking Form -->
+          <div class="form-card">
+            <h3>Book Your Free 15-Min Live Demo</h3>
+            <p>Experience a live test call tailored to your clinic or firm and receive a custom implementation quote.</p>
+
+            <form id="demoBookingForm">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="leadName">Your Name *</label>
+                  <input type="text" id="leadName" placeholder="Dr. / Adv. / CA / Name" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadOrg">Clinic / Company Name *</label>
+                  <input type="text" id="leadOrg" placeholder="e.g. Apex Dental Studio" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadCity">Area / City *</label>
+                  <input type="text" id="leadCity" placeholder="e.g. Powai, Mumbai" required />
+                </div>
+                <div class="form-field">
+                  <label for="leadPhone">WhatsApp Number *</label>
+                  <input type="tel" id="leadPhone" placeholder="+91 98XXX XXXXX" required />
+                </div>
+                <div class="form-field full">
+                  <label for="leadService">Select Service *</label>
+                  <select id="leadService" required>
+                    <option value="Service 1: 24/7 AI Voice & WhatsApp Receptionist">Service 1: 24/7 AI Voice &amp; WhatsApp Receptionist (Flagship)</option>
+                    <option value="Service 1 - Plan A: Pay-As-You-Go">Service 1 — Plan A: Pay-As-You-Go (₹35k setup + ₹5k/mo)</option>
+                    <option value="Service 1 - Plan B: All-Inclusive Growth">Service 1 — Plan B: All-Inclusive Growth (₹35k setup + ₹12k/mo)</option>
+                    <option value="Service 1 - Plan C: One-Time Ownership">Service 1 — Plan C: One-Time Ownership (₹60k one-time)</option>
+                    <option value="Service 2: AI MarTech & Lead Generation">Service 2: AI-Powered MarTech &amp; Lead Generation Systems (₹20k/mo)</option>
+                    <option value="Service 3: SME AI Strategy & Process Audit">Service 3: SME AI Strategy &amp; Business Process Audits (₹35k)</option>
+                    <option value="Service 4: Corporate AI Workshops & Training">Service 4: Corporate AI Workshops &amp; Executive Training (₹65k)</option>
+                    <option value="Service 5: WhiteSpaces AI OS Dashboard">Service 5: WhiteSpaces AI OS Micro-SaaS Dashboard (₹3,500/user/mo)</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-orange" style="width: 100%; margin-top: 18px;">
+                Get Free Live Demo &amp; Custom Quote
+              </button>
+
+              <div class="form-feedback" id="bookingFeedback">
+                Thank you! Preparing your demo request directly for <strong>ceo@whitespacesai.com</strong> and <strong>hello@whitespacesai.com</strong>...
+              </div>
+            </form>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer>
-    <div class="container footer-inner">
-      <div>WhiteSpaces AI</div>
-      <div>&copy; <span id="year"></span> WhiteSpaces AI. All rights reserved.</div>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <!-- Custom SVG Logo (NO 'W' letter) -->
+          <a href="#" class="logo">
+            <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="22" height="22" rx="6" stroke="#1E3A8A" stroke-width="3"/>
+              <rect x="14" y="14" width="22" height="22" rx="6" stroke="#0F2537" stroke-width="3"/>
+              <circle cx="20" cy="20" r="4.5" fill="#E85D04"/>
+            </svg>
+            <span class="logo-text">WhiteSpaces<span>AI</span></span>
+          </a>
+          <p class="footer-desc">
+            Mumbai's B2B AI Automation &amp; Growth Partner. Deploying 24/7 AI Voice &amp; WhatsApp Receptionists and business workflow systems in 5 working days.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our 5 Services</h4>
+          <ul>
+            <li><a href="#services">24/7 AI Voice &amp; WhatsApp Receptionist</a></li>
+            <li><a href="#services">AI MarTech &amp; Lead Generation</a></li>
+            <li><a href="#services">SME AI Strategy &amp; Process Audits</a></li>
+            <li><a href="#services">Corporate AI Workshops</a></li>
+            <li><a href="#services">WhiteSpaces AI OS Dashboard</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pricing &amp; Tools</h4>
+          <ul>
+            <li><a href="#pricing">Plan A: Pay-As-You-Go</a></li>
+            <li><a href="#pricing">Plan B: All-Inclusive Growth</a></li>
+            <li><a href="#pricing">Plan C: One-Time Ownership</a></li>
+            <li><a href="#live-demo">Live AI Receptionist Demo</a></li>
+            <li><a href="#roi-calculator">Missed-Call ROI Calculator</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Mumbai HQ &amp; Contact</h4>
+          <ul>
+            <li>Mumbai, Maharashtra, India</li>
+            <li><a href="mailto:ceo@whitespacesai.com">ceo@whitespacesai.com</a></li>
+            <li><a href="mailto:hello@whitespacesai.com">hello@whitespacesai.com</a></li>
+            <li><a href="https://whitespacesai.in" target="_blank" rel="noopener">www.whitespacesai.in</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span id="footerYear"></span> WhiteSpaces AI. All rights reserved.</div>
+        <div>Built for Clinics, Advisory Practices &amp; Enterprises in India.</div>
+      </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById('footerYear').textContent = new Date().getFullYear();
 
-    document.getElementById("inquiryForm").addEventListener("submit", function (e) {
+    // Interactive AI Receptionist Simulation
+    const scenarios = {
+      clinic: {
+        messages: [
+          { role: 'Caller (Patient)', type: 'caller', text: 'Hello, mujhe kal shaam ko skin consultation aur laser session ke liye appointment chahiye. Fees kya hai?' },
+          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Namaste! Welcome to Aura Skin & Dental Clinic, Powai. First consultation fee ₹800 hai. Kal shaam 5:30 PM aur 6:15 PM ke slots available hain. Kaunsa time book karoon?' },
+          { role: 'Caller (Patient)', type: 'caller', text: '5:30 PM confirm kar dijiye. Mera naam Rohan Verma hai.' },
+          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Done, Rohan! Kal 5:30 PM ka slot book ho gaya hai. Maine aapke WhatsApp par clinic location aur confirmation bhej diya hai.' }
+        ],
+        waTitle: 'WhatsApp Sent to Rohan Verma (+91 98201 XXXXX)',
+        waBody: 'Appointment Confirmed: Aura Skin & Dental Clinic | Tomorrow at 5:30 PM | Google Maps Pin attached. Auto 5-Star Review link scheduled 2 hrs post-visit.',
+        calTitle: 'Calendar Blocked: Tomorrow 5:30 PM – 6:00 PM',
+        calBody: 'Patient: Rohan Verma | Service: Skin Consultation | Status: Confirmed via AI Voice Receptionist (Duration: 42 sec).'
+      },
+      legal: {
+        messages: [
+          { role: 'Caller (Business Owner)', type: 'caller', text: 'Hi, I need to consult a senior partner regarding private limited company compliance and GST notice reply.' },
+          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Good afternoon! Thank you for calling Mehta & Associates CA & Legal Advisory. Our Senior Tax Partner has slots tomorrow at 11:00 AM or 3:30 PM. Shall I schedule a 30-minute consultation?' },
+          { role: 'Caller (Business Owner)', type: 'caller', text: 'Yes, please book 11:00 AM. I am Siddharth Nair from Andheri.' },
+          { role: 'WhiteSpaces AI Receptionist', type: 'ai', text: 'Confirmed, Mr. Nair. Your 11:00 AM consultation is booked. I have sent the Google Meet/office address and document checklist on WhatsApp.' }
+        ],
+        waTitle: 'WhatsApp Sent to Siddharth Nair (+91 98192 XXXXX)',
+        waBody: 'Consultation Confirmed: Mehta & Associates | Tomorrow at 11:00 AM | Checklist: Copy of GST Notice & Incorporation Certificate.',
+        calTitle: 'Calendar Blocked: Tomorrow 11:00 AM – 11:30 AM',
+        calBody: 'Client: Siddharth Nair | Matter: GST Notice & Compliance | Status: Confirmed via AI Receptionist (Duration: 38 sec).'
+      }
+    };
+
+    let currentTab = 'clinic';
+    let simTimers = [];
+
+    const transcriptFeed = document.getElementById('transcriptFeed');
+    const waTitle = document.getElementById('waTitle');
+    const waBody = document.getElementById('waBody');
+    const calTitle = document.getElementById('calTitle');
+    const calBody = document.getElementById('calBody');
+    const waCard = document.getElementById('waPreviewCard');
+    const calCard = document.getElementById('calPreviewCard');
+    const audioWave = document.getElementById('audioWave');
+    const simStatusText = document.getElementById('simStatusText');
+
+    function renderInitialTranscript(tabKey) {
+      simTimers.forEach(clearTimeout);
+      simTimers = [];
+      audioWave.classList.remove('playing');
+      simStatusText.textContent = 'Ready to simulate';
+      waCard.classList.remove('highlighted');
+      calCard.classList.remove('highlighted');
+
+      const data = scenarios[tabKey];
+      transcriptFeed.innerHTML = '';
+      data.messages.slice(0, 2).forEach(m => {
+        const div = document.createElement('div');
+        div.className = 'msg ' + (m.type === 'ai' ? 'msg-ai' : 'msg-caller');
+        div.innerHTML = `<span class="msg-role">${m.role}</span>${m.text}`;
+        transcriptFeed.appendChild(div);
+      });
+      waTitle.textContent = 'WhatsApp Confirmation Ready';
+      waBody.textContent = 'Click "Play Sample Interaction" to trigger instant WhatsApp booking confirmation.';
+      calTitle.textContent = 'Google Calendar Sync Ready';
+      calBody.textContent = 'Checks live availability and blocks appointment slot automatically.';
+    }
+
+    document.querySelectorAll('.demo-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.demo-tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentTab = btn.dataset.tab;
+        renderInitialTranscript(currentTab);
+      });
+    });
+
+    document.getElementById('playSimBtn').addEventListener('click', () => {
+      simTimers.forEach(clearTimeout);
+      simTimers = [];
+      const data = scenarios[currentTab];
+      transcriptFeed.innerHTML = '';
+      waCard.classList.remove('highlighted');
+      calCard.classList.remove('highlighted');
+      audioWave.classList.add('playing');
+      simStatusText.textContent = 'Live AI Call in Progress...';
+
+      data.messages.forEach((m, idx) => {
+        const t = setTimeout(() => {
+          const div = document.createElement('div');
+          div.className = 'msg ' + (m.type === 'ai' ? 'msg-ai' : 'msg-caller');
+          div.innerHTML = `<span class="msg-role">${m.role}</span>${m.text}`;
+          transcriptFeed.appendChild(div);
+
+          if (idx === data.messages.length - 1) {
+            audioWave.classList.remove('playing');
+            simStatusText.textContent = 'Call Completed • Booked!';
+            waTitle.textContent = data.waTitle;
+            waBody.textContent = data.waBody;
+            calTitle.textContent = data.calTitle;
+            calBody.textContent = data.calBody;
+            waCard.classList.add('highlighted');
+            calCard.classList.add('highlighted');
+          }
+        }, idx * 1100);
+        simTimers.push(t);
+      });
+    });
+
+    renderInitialTranscript('clinic');
+
+    // Interactive ROI Calculator
+    const missedCallsSlider = document.getElementById('missedCallsSlider');
+    const avgRevSlider = document.getElementById('avgRevSlider');
+    const missedCallsVal = document.getElementById('missedCallsVal');
+    const avgRevVal = document.getElementById('avgRevVal');
+    const monthlyLostOut = document.getElementById('monthlyLostOut');
+    const annualRecoveredOut = document.getElementById('annualRecoveredOut');
+
+    function formatINR(num) {
+      return '₹' + Math.round(num).toLocaleString('en-IN');
+    }
+
+    function updateCalculator() {
+      const weeklyMissed = parseInt(missedCallsSlider.value, 10);
+      const avgRev = parseInt(avgRevSlider.value, 10);
+
+      missedCallsVal.textContent = weeklyMissed + ' calls / week';
+      avgRevVal.textContent = formatINR(avgRev);
+
+      const monthlyCalls = weeklyMissed * 4.33;
+      const monthlyLost = monthlyCalls * avgRev;
+      const annualRecovered = (weeklyMissed * 52) * avgRev * 0.35;
+
+      monthlyLostOut.textContent = formatINR(monthlyLost) + ' / mo';
+      annualRecoveredOut.textContent = formatINR(annualRecovered) + ' / yr';
+    }
+
+    missedCallsSlider.addEventListener('input', updateCalculator);
+    avgRevSlider.addEventListener('input', updateCalculator);
+    updateCalculator();
+
+    // Service Pre-fill Helper
+    function selectService(serviceLabel) {
+      const sel = document.getElementById('leadService');
+      for (let i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value === serviceLabel) {
+          sel.selectedIndex = i;
+          break;
+        }
+      }
+    }
+
+    // Booking Form Submission
+    document.getElementById('demoBookingForm').addEventListener('submit', function(e) {
       e.preventDefault();
-      var name = document.getElementById("name").value.trim();
-      var email = document.getElementById("email").value.trim();
-      var company = document.getElementById("company").value.trim();
-      var message = document.getElementById("message").value.trim();
+      const name = document.getElementById('leadName').value.trim();
+      const org = document.getElementById('leadOrg').value.trim();
+      const city = document.getElementById('leadCity').value.trim();
+      const phone = document.getElementById('leadPhone').value.trim();
+      const service = document.getElementById('leadService').value;
 
-      var subject = encodeURIComponent("Website Inquiry from " + name + (company ? " (" + company + ")" : ""));
-      var body = encodeURIComponent(
-        "Name: " + name + "
-" +
-        "Email: " + email + "
-" +
-        "Company: " + (company || "Not specified") + "
+      document.getElementById('bookingFeedback').style.display = 'block';
 
-" +
-        "Message:
-" + message
+      const subject = encodeURIComponent('Free 15-Min AI Demo Request — ' + org + ' (' + city + ')');
+      const body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Clinic / Company: ' + org + '\n' +
+        'Area / City: ' + city + '\n' +
+        'WhatsApp Number: ' + phone + '\n' +
+        'Selected Vertical / Plan: ' + service + '\n\n' +
+        'Please schedule our 15-minute live AI demo.'
       );
 
-      document.getElementById("formStatus").style.display = "block";
-      window.location.href = "mailto:hello@whitespacesai.com?subject=" + subject + "&body=" + body;
+      window.location.href = 'mailto:ceo@whitespacesai.com?cc=hello@whitespacesai.com&subject=' + subject + '&body=' + body;
     });
   </script>
 
